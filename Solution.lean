@@ -1,5 +1,6 @@
 module
 
+public import Mathlib.Order.Lattice.Nat
 public import IntervalsTuran.OriginalProof.Section2.GeneralSpectrumPaper
 
 /-! # Proofs of the square and nonsquare branches of LPS Theorem 4.1 -/
@@ -11,9 +12,26 @@ namespace LPS1988.Palomar
 
 open QEC.Coding.TannerLiftedProduct
 
+/-- Least encoding of a pair of residues satisfying `x² + y² + 1 = 0`. -/
+noncomputable def splittingIndex (q : ℕ) : ℕ :=
+  sInf {n : ℕ | n < q ^ 2 ∧
+    ((n / q : ℕ) : ZMod q) ^ 2 + ((n % q : ℕ) : ZMod q) ^ 2 + 1 = 0}
+
+/-- Reduction of the quaternion at the fixed splitting coordinates modulo `q`. -/
+noncomputable def generatorMatrix (q : ℕ) (t : LPSQuaternion) :
+    Matrix (Fin 2) (Fin 2) (ZMod q) :=
+  let a : ZMod q := t.a
+  let b : ZMod q := t.b
+  let c : ZMod q := t.c
+  let d : ZMod q := t.d
+  let x : ZMod q := (splittingIndex q / q : ℕ)
+  let y : ZMod q := (splittingIndex q % q : ℕ)
+  !![a + b * x + d * y, -b * y + c + d * x;
+     -b * y - c + d * x, a - b * x - d * y]
+
 /-- The element `g` is the projective class of the explicit two-by-two matrix of `t`. -/
 def represents (q : ℕ) [Fact q.Prime] (t : LPSQuaternion) (g : PGL(2, ZMod q)) : Prop :=
-  ∃ M : GL (Fin 2) (ZMod q), M.val = lpsQuaternionMatrix q t ∧ Matrix.ProjGenLinGroup.mk M = g
+  ∃ M : GL (Fin 2) (ZMod q), M.val = generatorMatrix q t ∧ Matrix.ProjGenLinGroup.mk M = g
 
 /-- Right-Cayley adjacency on real functions, summing separately over every quaternion label. -/
 noncomputable def adjacency {p : ℕ} {G : Type} [Group G] (label : LPSGeneratorIndex p → G) :
@@ -30,11 +48,27 @@ noncomputable def adjacency {p : ℕ} {G : Type} [Group G] (label : LPSGenerator
 
 open IntervalsTuran.OriginalProof.Section2
 
+private theorem splittingIndex_eq (q : ℕ) [Fact q.Prime] :
+    splittingIndex q = lpsEffectiveResiduePairIndex q := by
+  let s : Set ℕ := {n | lpsResiduePairCandidate q n}
+  have hs : s.Nonempty := exists_lpsResiduePairCandidate q
+  change sInf s = Nat.find (exists_lpsResiduePairCandidate q)
+  exact le_antisymm (Nat.sInf_le (s := s) (Nat.find_spec (exists_lpsResiduePairCandidate q)))
+    (Nat.find_min' _ (Nat.sInf_mem hs))
+
+private theorem generatorMatrix_eq (q : ℕ) [Fact q.Prime] (t : LPSQuaternion) :
+    generatorMatrix q t = lpsQuaternionMatrix q t := by
+  unfold generatorMatrix lpsQuaternionMatrix lpsResidueX lpsResidueY
+    lpsEffectiveResidueX lpsEffectiveResidueY
+  rw [splittingIndex_eq]
+
 private theorem represents_iff {q : ℕ} [Fact q.Prime] {G : Type}
     (π : G → PGL(2, ZMod q)) (hπ : Function.Injective π) (t : LPSQuaternion)
     (v : G) (M : GL (Fin 2) (ZMod q)) (hM : M.val = lpsQuaternionMatrix q t)
     (hv : π v = Matrix.ProjGenLinGroup.mk M) (g : G) :
     represents q t (π g) ↔ g = v := by
+  unfold represents
+  rw [generatorMatrix_eq]
   constructor
   · rintro ⟨N, hN, hNg⟩
     have hNM : N = M := Units.ext (hN.trans hM.symm)

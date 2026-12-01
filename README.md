@@ -37,7 +37,7 @@
 
 本次选取定理 4.1 的两个声明。`LPS1988.Palomar.psl_ramanujan` 处理平方剩余分支，排除单重特征值 (p+1) 后给出 Ramanujan 界。`LPS1988.Palomar.pgl_ramanujan` 处理非剩余分支，两个单重的平凡特征值为 ±(p+1)。两条声明也给出 p+1 个四元数标签、每个标签对应的射影矩阵，以及这些标签生成整个顶点群的结论。上表列出的围长、直径和其他结果另有各自的核验入口。
 
-[Challenge](Challenge.lean) 只从 Mathlib 导入，写出四元数坐标、有限域矩阵和按标签求和的邻接算子。[Solution](Solution.lean) 将这个算子逐点等同于原证明的算子，并调用两支已经证明的谱定理。陈述和证明在各自的 Lean 环境中拥有同名定理。待比较的名称与允许的公理见 [Comparator 配置](comparator.json)。数学来源、贡献和审阅记录见 [formalization.yaml](formalization.yaml)。
+[Challenge](Challenge.lean) 只从 Mathlib 导入。它取模 q 满足 x²+y²+1=0 的解中编码 qx+y 最小的一组，用它写出每个四元数的矩阵，再按标签求和定义邻接算子。[Solution](Solution.lean) 证明这个最小编码等于原实现算出的编码，将两个邻接算子逐点等同，并调用两支已经证明的谱定理。待比较的声明与允许的公理见 [Comparator 配置](comparator.json)。数学来源、贡献和审阅记录见 [formalization.yaml](formalization.yaml)。
 
 在下节的依赖缓存命令运行后，可单独复核本条目。最后一条命令使用 Linux 的 `bubblewrap` 执行隔离比较，并启用 NanoDa。公开 GitHub 仓库也可从 Actions 手动运行 [Palomar 完整预检](.github/workflows/palomar-preflight.yml)，核验所选提交。
 

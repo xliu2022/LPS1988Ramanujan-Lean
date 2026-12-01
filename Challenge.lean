@@ -10,14 +10,11 @@ The corresponding sources and licence are in IntervalsTuran/OriginalProof/Vendor
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Data.Finset.Interval
 public import Mathlib.Data.Int.Interval
-public import Mathlib.Data.Nat.Find
-public import Mathlib.FieldTheory.Finite.Basic
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
 public import Mathlib.LinearAlgebra.Matrix.Notation
 public import Mathlib.NumberTheory.LegendreSymbol.Basic
-public import Mathlib.Tactic.LinearCombination
-public import Mathlib.Tactic.Ring
+public import Mathlib.Order.Lattice.Nat
 
 /-!
 # The spectrum of the LPS Cayley graphs
@@ -92,78 +89,32 @@ abbrev LPSGeneratorIndex (p : ℕ) :=
 noncomputable instance : Fintype (LPSGeneratorIndex p) :=
   Fintype.ofFinset (lpsQuaternionShell p) fun _ => Iff.rfl
 
-/-- Finite encoded pair test for the quaternion residue coordinates. -/
-def lpsResiduePairCandidate (q n : ℕ) : Prop :=
-  n < q ^ 2 ∧
-    ((n / q : ℕ) : ZMod q) ^ 2 + ((n % q : ℕ) : ZMod q) ^ 2 + 1 = 0
-
-instance (q : ℕ) : DecidablePred (lpsResiduePairCandidate q) :=
-  fun _ => inferInstanceAs (Decidable (_ ∧ _))
-
-theorem exists_lpsResiduePairCandidate (q : ℕ) [Fact q.Prime] :
-    ∃ n, lpsResiduePairCandidate q n := by
-  let : NeZero q := ⟨(Fact.out : q.Prime).ne_zero⟩
-  obtain ⟨x, y, hxy⟩ := ZMod.sq_add_sq q (-1)
-  have hq : 0 < q := (Fact.out : q.Prime).pos
-  have hx := ZMod.val_lt x
-  have hy := ZMod.val_lt y
-  refine ⟨x.val * q + y.val, ?_, ?_⟩
-  · have hx' : x.val + 1 ≤ q := by omega
-    calc
-      x.val * q + y.val < x.val * q + q := by omega
-      _ = (x.val + 1) * q := by ring
-      _ ≤ q * q := Nat.mul_le_mul_right q hx'
-      _ = q ^ 2 := by ring
-  · have hDiv : (x.val * q + y.val) / q = x.val := by
-      rw [Nat.add_div (by omega)]
-      simp [Nat.div_eq_of_lt hy, Nat.mod_eq_of_lt hy, Nat.not_le_of_lt hy, Nat.mul_div_cancel _ hq]
-    have hMod : (x.val * q + y.val) % q = y.val := by
-      simp [Nat.add_mod, Nat.mod_eq_of_lt hy]
-    rw [hDiv, hMod, ZMod.natCast_zmod_val, ZMod.natCast_zmod_val]
-    linear_combination hxy
-
-/-- A finite search with erased existence proof, using a real decidable predicate. -/
-def lpsEffectiveResiduePairIndex (q : ℕ) [Fact q.Prime] : ℕ :=
-  Nat.find (exists_lpsResiduePairCandidate q)
-
-/-- First coordinate of the least encoded solution of x² + y² = −1. -/
-def lpsEffectiveResidueX (q : ℕ) [Fact q.Prime] : ZMod q :=
-  (lpsEffectiveResiduePairIndex q / q : ℕ)
-
-/-- Second coordinate of the same solution of x² + y² = −1. -/
-def lpsEffectiveResidueY (q : ℕ) [Fact q.Prime] : ZMod q :=
-  (lpsEffectiveResiduePairIndex q % q : ℕ)
-
-/-- Computed finite-field coordinates satisfying `x²+y²+1=0`. -/
-def lpsResidueX (q : ℕ) [Fact q.Prime] : ZMod q :=
-  lpsEffectiveResidueX q
-
-/-- Second splitting coordinate of the quaternion matrix. -/
-def lpsResidueY (q : ℕ) [Fact q.Prime] : ZMod q :=
-  lpsEffectiveResidueY q
-
-/-- The LPS matrix attached to an integral quaternion, reduced modulo `q`. -/
-def lpsQuaternionMatrix
-    (q : ℕ) [Fact q.Prime]
-    (t : LPSQuaternion) : Matrix (Fin 2) (Fin 2) (ZMod q) :=
-  let a : ZMod q := t.a
-  let b : ZMod q := t.b
-  let c : ZMod q := t.c
-  let d : ZMod q := t.d
-  let x := lpsResidueX q
-  let y := lpsResidueY q
-  !![a + b * x + d * y, -b * y + c + d * x;
-     -b * y - c + d * x, a - b * x - d * y]
-
 end QEC.Coding.TannerLiftedProduct
 
 namespace LPS1988.Palomar
 
 open QEC.Coding.TannerLiftedProduct
 
+/-- Least encoding of a pair of residues satisfying `x² + y² + 1 = 0`. -/
+noncomputable def splittingIndex (q : ℕ) : ℕ :=
+  sInf {n : ℕ | n < q ^ 2 ∧
+    ((n / q : ℕ) : ZMod q) ^ 2 + ((n % q : ℕ) : ZMod q) ^ 2 + 1 = 0}
+
+/-- Reduction of the quaternion at the fixed splitting coordinates modulo `q`. -/
+noncomputable def generatorMatrix (q : ℕ) (t : LPSQuaternion) :
+    Matrix (Fin 2) (Fin 2) (ZMod q) :=
+  let a : ZMod q := t.a
+  let b : ZMod q := t.b
+  let c : ZMod q := t.c
+  let d : ZMod q := t.d
+  let x : ZMod q := (splittingIndex q / q : ℕ)
+  let y : ZMod q := (splittingIndex q % q : ℕ)
+  !![a + b * x + d * y, -b * y + c + d * x;
+     -b * y - c + d * x, a - b * x - d * y]
+
 /-- The element `g` is the projective class of the explicit two-by-two matrix of `t`. -/
 def represents (q : ℕ) [Fact q.Prime] (t : LPSQuaternion) (g : PGL(2, ZMod q)) : Prop :=
-  ∃ M : GL (Fin 2) (ZMod q), M.val = lpsQuaternionMatrix q t ∧ Matrix.ProjGenLinGroup.mk M = g
+  ∃ M : GL (Fin 2) (ZMod q), M.val = generatorMatrix q t ∧ Matrix.ProjGenLinGroup.mk M = g
 
 /-- Right-Cayley adjacency on real functions, summing separately over every quaternion label. -/
 noncomputable def adjacency {p : ℕ} {G : Type} [Group G] (label : LPSGeneratorIndex p → G) :
