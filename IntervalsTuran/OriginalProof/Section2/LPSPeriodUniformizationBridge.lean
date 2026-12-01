@@ -2,8 +2,10 @@
 Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntervalsTuran.OriginalProof.Section2.LPSHeckePeriodClosure
-import IntervalsTuran.OriginalProof.Section2.ActualPeriodTateComparison
+module
+
+public import IntervalsTuran.OriginalProof.Section2.LPSHeckePeriodClosure
+public import IntervalsTuran.OriginalProof.Section2.ActualPeriodTateComparison
 
 /-!
 # The remaining uniformization input in the LPS arithmetic bridge
@@ -17,6 +19,8 @@ Constructing this injection for the genuine Jacobian, and supplying the same
 object's reduction, quadratic and purity data, remain explicit open inputs.
 The abstract source group below is not declared to be a Jacobian.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

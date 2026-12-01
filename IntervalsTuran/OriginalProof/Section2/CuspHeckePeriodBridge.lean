@@ -2,10 +2,12 @@
 Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntervalsTuran.OriginalProof.Section2.CuspHeckeTateBridge
-import IntervalsTuran.OriginalProof.Section2.LPSHeckeCharacteristic
-import IntervalsTuran.OriginalProof.Section2.HeckePeriodLattice
-import IntervalsTuran.OriginalProof.Vendor.TianyiPeriodPolynomial.CharacteristicPolynomial
+module
+
+public import IntervalsTuran.OriginalProof.Section2.CuspHeckeTateBridge
+public import IntervalsTuran.OriginalProof.Section2.LPSHeckeCharacteristic
+public import IntervalsTuran.OriginalProof.Section2.HeckePeriodLattice
+public import IntervalsTuran.OriginalProof.Vendor.TianyiPeriodPolynomial.CharacteristicPolynomial
 
 /-!
 # An integral period lattice supplies the common Hecke polynomial
@@ -21,6 +23,8 @@ same operators. Neither the common polynomial nor finite freeness of Tate
 is assumed. Constructing the modular-curve period lattice and the actual
 geometric comparison remains a separate task.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 

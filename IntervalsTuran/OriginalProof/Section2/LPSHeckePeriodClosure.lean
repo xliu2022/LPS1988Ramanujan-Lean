@@ -2,8 +2,10 @@
 Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
-import IntervalsTuran.OriginalProof.Section2.ActualCuspHeckePolynomial
-import IntervalsTuran.OriginalProof.Section2.LPSActualPeriodBridge
+module
+
+public import IntervalsTuran.OriginalProof.Section2.ActualCuspHeckePolynomial
+public import IntervalsTuran.OriginalProof.Section2.LPSActualPeriodBridge
 
 /-!
 # The actual Hecke period action in the LPS arithmetic bridge
@@ -14,6 +16,8 @@ specific action on the original lattice. The original Tate realization,
 reduction, quadratic and purity inputs remain explicit: this module does
 not assert they have been constructed on a genuine Jacobian.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

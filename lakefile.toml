@@ -1,13 +1,19 @@
 # Independent LPS checkpoint, 2026-11-30. Historical proof namespaces are retained.
 name = "lpsFormalization"
 version = "0.24.0"
-defaultTargets = ["LPS"]
+defaultTargets = ["LPS", "Challenge", "Solution"]
 
 [[lean_lib]]
 name = "LPS"
 
 [[lean_lib]]
 name = "IntervalsTuran"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
 
 [[require]]
 name = "mathlib"

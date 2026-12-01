@@ -33,6 +33,20 @@
 
 本工程按数学命题组织证明。模形式、Picard 群、Hecke 算子以及四平方表示数使用已有的形式化结果。对于平方剩余分支，`GeneralSpectrumDiameter` 从两个具体的四元数代表元还推出 q⁴ ≤ 16pᴰ，其中 D 为底图直径。局部解释中，Hamilton 四元数在 ℚₚ 上的分裂使用 Hensel 引理。Λ(2) 的忠实射影像是离散子群，其子群无挠。Λ(2) 和两支的 Λ(2q) 在局部群中的商空间均紧。PGL₂(ℤₚ) 在 PGL₂(ℚₚ) 中的像既紧又开。格的位似类上的树使用 Ludwig 和 Merten 的形式化，归属、锁定版本与许可证见 `IntervalsTuran/OriginalProof/Vendor/BruhatTits/UPSTREAM.md`。完整双陪集图识别见上表。关于其他算术群的一般自守形式理论、历史优先权和引述的备选证明路线，均未作逐句形式化。
 
+## Palomar 登记范围
+
+本次选取定理 4.1 的两个声明。`LPS1988.Palomar.psl_ramanujan` 处理平方剩余分支，排除单重特征值 (p+1) 后给出 Ramanujan 界。`LPS1988.Palomar.pgl_ramanujan` 处理非剩余分支，两个单重的平凡特征值为 ±(p+1)。两条声明也给出 p+1 个四元数标签、每个标签对应的射影矩阵，以及这些标签生成整个顶点群的结论。上表列出的围长、直径和其他结果另有各自的核验入口。
+
+[Challenge](Challenge.lean) 只从 Mathlib 导入，写出四元数坐标、有限域矩阵和按标签求和的邻接算子。[Solution](Solution.lean) 将这个算子逐点等同于原证明的算子，并调用两支已经证明的谱定理。陈述和证明在各自的 Lean 环境中拥有同名定理。待比较的名称与允许的公理见 [Comparator 配置](comparator.json)。数学来源、贡献和审阅记录见 [formalization.yaml](formalization.yaml)。
+
+在下节的依赖缓存命令运行后，可单独复核本条目。最后一条命令使用 Linux 的 `bubblewrap` 执行隔离比较，并启用 NanoDa。公开 GitHub 仓库也可从 Actions 手动运行 [Palomar 完整预检](.github/workflows/palomar-preflight.yml)，核验所选提交。
+
+```sh
+lake build +Challenge:olean +Solution:olean
+lake env lean verification/lps1988/PalomarAudit.lean
+lake comparator --config comparator.json
+```
+
 ## 复核
 
 解压后从项目根目录运行，首次构建需要下载锁定的依赖及数学库缓存。
@@ -48,6 +62,6 @@ lake env lean verification/lps1988/checks/GeneralCombinatoricsCounterexampleExac
 sha256sum -c SHA256SUMS
 ```
 
-整包的公开导入检查在 `verification/lps1988/ConsumerAudit.lean` 和同名日志，`dependency-closure.json` 记录从 `LPS` 可达的项目模块数量，`source-scan.json` 记录全部发布项目源码的证明占位符扫描结果，`aggregate.json` 记录入口编译结果。公开导入入口为 `LPS`，所有新结果也可通过 `IntervalsTuran.OriginalProof.Section2.LPS1988Checked` 导入。文件名对应的模块均在 `IntervalsTuran/OriginalProof/Section2/`。建议从表中的声明和 `checks/` 开始阅读。带 `_of_representation` 的中间定理把表示数估计作为参数。上表列出的最终谱定理已证明这个估计。核验文件中的 `#print axioms` 会递归报告依赖，最终声明使用的公理限于 Lean 的 `propext`、`Classical.choice`、`Quot.sound`。
+整包的公开导入检查在 `verification/lps1988/ConsumerAudit.lean` 和同名日志，`dependency-closure.json` 记录从 `LPS` 可达的项目模块数量，`source-scan.json` 分别记录证明源码中的占位符及 Challenge 的两处题面占位符，`aggregate.json` 记录原发布入口的编译结果。可运行 `python3 verification/lps1988/scan_lps_sources.py .` 重做源码扫描。公开导入入口为 `LPS`，上表列出的结果也可通过 `IntervalsTuran.OriginalProof.Section2.LPS1988Checked` 导入。文件名对应的模块均在 `IntervalsTuran/OriginalProof/Section2/`。建议从表中的声明和 `checks/` 开始阅读。带 `_of_representation` 的中间定理把表示数估计作为参数。上表列出的最终谱定理已证明这个估计。核验文件中的 `#print axioms` 会递归报告依赖，最终声明使用的公理限于 Lean 的 `propext`、`Classical.choice`、`Quot.sound`。
 
-`BUILD-INPUTS.json` 和 `SOURCE-MODULES.tsv` 对应本次发布。固定 p=137 的早期记录保存在 `verification/verified.json` 与 `verification/fixed137-baseline/`。许可证和上游归属见 `LICENSE`、`NOTICE` 、`third-party/` 和 `IntervalsTuran/OriginalProof/Vendor/BruhatTits/UPSTREAM.md`。根目录 NOTICE 带有早期发布的时间信息。
+`BUILD-INPUTS.json` 和 `SOURCE-MODULES.tsv` 对应本次发布。固定 p=137 的早期记录保存在 `verification/verified.json` 与 `verification/fixed137-baseline/`。该目录中的 JSON 和 TSV 保留当时的哈希。归档入口 `LPS.lean` 已补上 `module` 并把原导入改为公开导入。许可证和上游归属见 `LICENSE`、`NOTICE` 、`third-party/` 和 `IntervalsTuran/OriginalProof/Vendor/BruhatTits/UPSTREAM.md`。根目录 NOTICE 带有早期发布的时间信息。

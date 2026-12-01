@@ -1,5 +1,10 @@
 {
-  "project_lean_sources": 2468,
-  "matched_sorry_admit_axiom_tokens": 0,
-  "scope": "Published project .lean sources, excluding comments, strings and verification scripts. External packages remain pinned by lake-manifest.json."
+  "project_lean_sources": 2470,
+  "matched_sorry_admit_axiom_tokens": 2,
+  "proof_source_hits": {},
+  "challenge_tokens": [
+    "sorry",
+    "sorry"
+  ],
+  "scope": "Project sources outside .git, .lake and verification. Counts sorry, admit and axiom outside comments and strings."
 }

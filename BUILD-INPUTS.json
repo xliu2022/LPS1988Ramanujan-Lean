@@ -844,5 +844,13 @@
   ],
   "previous_release_inputs": "verification/fixed137-baseline/BUILD-INPUTS.json",
   "source_manifest": "SOURCE-MODULES.tsv",
-  "axiom_audit": "verification/lps1988/scope-and-axioms.json"
+  "axiom_audit": "verification/lps1988/scope-and-axioms.json",
+  "package_default_targets": [
+    "LPS",
+    "Challenge",
+    "Solution"
+  ],
+  "palomar_config": "comparator.json",
+  "palomar_metadata": "formalization.yaml",
+  "palomar_axiom_audit": "verification/lps1988/PalomarAudit.lean"
 }

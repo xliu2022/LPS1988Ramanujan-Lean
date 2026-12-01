@@ -1,0 +1,93 @@
+version: "v0.4"
+
+project:
+  name: "The Ramanujan bound for the Lubotzky–Phillips–Sarnak Cayley graphs"
+  description: >-
+    For distinct primes p and q congruent to 1 modulo 4, the p+1 normalized
+    integral quaternions of norm p give a connected labelled Cayley graph.
+    The vertex group is PSL₂(F_q) when p is a quadratic residue modulo q and
+    PGL₂(F_q) when it is a nonresidue. Every nontrivial eigenvalue of the
+    adjacency operator has absolute value at most 2√p. The eigenvalue p+1 is
+    simple in both branches, as is −(p+1) in the PGL₂ branch. This is the
+    spectral assertion of Theorem 4.1 of Lubotzky, Phillips and Sarnak (1988),
+    with the adjacency sum counting each quaternion label once.
+  authors: ["Xizhi Liu"]
+  responsible_maintainers: ["Xizhi Liu"]
+  license: "Apache-2.0"
+
+repository:
+  role: substantive-development
+
+classification:
+  arxiv: ["math.CO", "math.NT"]
+  msc2020: ["05C50", "05C25", "11F72"]
+
+sources:
+  - title: "Ramanujan graphs"
+    authors: ["Alexander Lubotzky", "Ralph Phillips", "Peter Sarnak"]
+    type: paper
+    id: "doi:10.1007/BF02126799"
+    location: "https://doi.org/10.1007/BF02126799"
+    relationship: formalizes
+    note: "Combinatorica 8 (1988), 261–277. Construction in §2, generation in §3, and Theorem 4.1 in §4."
+
+related_formalizations:
+  - id: "https://github.com/QudeLeap/Lean-QECert/tree/c0ff74952c65b48e2ba5430fc4dfa4459d120440"
+    relationship: adapts
+    note: >-
+      The quaternion coordinates, finite norm shells, matrix reduction and
+      several theta-series and Hecke arguments use this Apache-2.0 development.
+      The Challenge restates the coordinate and shell definitions. The source
+      manifests are under IntervalsTuran/OriginalProof/Vendor/.
+  - id: "https://github.com/TianyiPeng/fermats-last-theorem/tree/9e5f05a13048588eeef806e16f4cb2161801bc8a"
+    relationship: adapts
+    note: >-
+      The proof uses ports of algebraic geometry, Picard and Tate theory and
+      Hecke operators. The vendor directories retain upstream copyright,
+      attribution and source records. See third-party/README.md.
+
+status:
+  scope: >-
+    Comparator selects LPS1988.Palomar.psl_ramanujan and
+    LPS1988.Palomar.pgl_ramanujan. Both include the label count, the matrix
+    characterization of each label, generation of the vertex group, the bound
+    for nontrivial eigenvalues, and the stated multiplicities. The README also
+    indexes the wider library's separate results on girth, diameter and expansion.
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: other
+      models: ["OpenAI GPT"]
+      tool_setup: >-
+        Xizhi Liu reports using GPT for the original Lean formalization.
+        The model version and the division of work on individual proofs
+        were not specified.
+    - method: agent
+      models: ["OpenAI GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Codex prepared the statement and the proof connecting its explicit
+        adjacency operator to the existing spectral theorems, ported historical
+        module headers and ran the local submission checks.
+
+fidelity:
+  divergences: >-
+    The fixed finite-field splitting gives matrices simultaneously conjugate
+    to equation (2.1), as proved in GeneralGirthMatrixComparison.lean. The
+    Legendre symbol hypotheses force p and q to be distinct. Quaternion labels
+    survive reduction with multiplicity, including a diagonal contribution for
+    every loop. This distinction matters for small q, where passing to the
+    underlying simple graph can change the spectrum. Subgroup generation
+    expresses connectedness of the Cayley graph. Multiplicity is the dimension
+    of a real eigenspace of the symmetric adjacency operator.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    Codex compared both recorded statements with the construction and Theorem
+    4.1 in the paper, and checked the right-translation convention and the two
+    exceptional-eigenvalue lists against GeneralSpectrumPaper.lean.
+    The original release's transitive axiom logs are in verification/lps1988/.
+    The supplied snapshot contains no record of independent human review of
+    the Lean proof.
