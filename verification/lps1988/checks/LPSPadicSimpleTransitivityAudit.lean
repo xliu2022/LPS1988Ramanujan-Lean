@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSPadicSimpleTransitivity
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_simply_transitive

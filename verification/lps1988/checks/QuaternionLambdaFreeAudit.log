@@ -1,0 +1,6 @@
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.card_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.freeGroupEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

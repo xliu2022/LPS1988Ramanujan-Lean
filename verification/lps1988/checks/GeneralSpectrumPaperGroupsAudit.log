@@ -1,0 +1,30 @@
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.lambdaQuotientEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.lambdaQuotientEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.quaternion_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.quaternion_reduction_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_girth_lower_bound_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.not_bipartite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.moore_diameter_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.log_order_le_diameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

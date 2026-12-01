@@ -1,0 +1,3 @@
+'IntervalsTuran.LPS1988.card_pgl_two_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.card_projective_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.simple_graph_obstruction_61_5' depends on axioms: [propext, Classical.choice, Quot.sound]

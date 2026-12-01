@@ -1,0 +1,372 @@
+'IntervalsTuran.LPS1988.periodic_divisor_coefficient_lps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.periodFiveExample_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.periodFiveExample_normalized_tends_to_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.periodFiveExample_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.card_pgl_two_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.card_projective_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.simple_graph_obstruction_61_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.psl_projective_line_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.schreier_nonconstant_eigenvalue_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.catalan_le_closed_walks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.alon_boppana' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.alon_proposition_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.diameter_of_zeroSum_ramanujan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_girth_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.cayley_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_girth_pow_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.labelledGirth_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_bipartite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralLPS.trace_hecke_eq_theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.LPSMatrixComparison.simultaneous_projective_conjugacy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionFactorization.existsUnique_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionFactorization.parity_factorization_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionFactorization.alternating_as_scaled_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_egirth_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_girth_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.cayley_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_isRegular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.labelledGirth_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.spectral_moment_eq_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.kestenMcKay_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.kestenMcKay_isProbabilityMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.kesten_mckay_weak_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.projective_line_psl_of_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.projective_line_pgl_of_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.bipartite_diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.smallModulus_connected_diameter_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.smallModulus_printed_diameter_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.smallModulus_printed_independence_and_color_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.jacobi_four_square_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.lps_label_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.psl_degree_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.printed_periodic_lemma_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.card_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.freeGroupEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaGraph_isTree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaGraph_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambda_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.class_mem_congruence_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.congruence_subgroup_at_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.LabelledHecke.spectral_sum_eq_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.representation_main_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.representation_main_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.odd_representation_number' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.exists_parameters_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.girth_four_thirds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.psl_family_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.pgl_family_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.alon_proposition_5_2_of_ordinary_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.psl_simple_eigenvalues_of_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.pgl_simple_eigenvalues_of_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.order_le_pow_diameter_of_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.moore_diameter_bound_of_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.log_order_le_diameter_of_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.kestenMcKay_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralLPS.weightTwoHeckeBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralLPS.representation_deviation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralLPS.representation_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.weighted_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.weighted_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.weighted_generates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.weighted_generates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.negative_eigenfunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.lambdaQuotientEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.lambdaQuotientEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.quaternion_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.quaternion_reduction_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_girth_lower_bound_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.not_bipartite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.moore_diameter_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.log_order_le_diameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.lambdaGraphIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.lambdaGraphIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.diameter_tree_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.diameter_tree_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.ramanujan_simple_pgl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.ramanujan_simple_psl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.sectionFive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.support_diameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.independent_and_chromatic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.labelled_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.labelled_coloring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.support_diameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.printed_diameter_of_power_in_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.hoffman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.projective_line_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.projective_line_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.arbitrarily_large_girth_chromatic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.independence_exponent_of_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.scalarLabel65521_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.smallModulus_no_labelled_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.smallModulus_labelled_independent_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionFactorization.isUnit_iff_signed_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.independence_actual_girth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.unbounded_actual_girth_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.exists_residue_in_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.prescribed_independence_exponent_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.prescribed_independence_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.regular_prescribed_independence_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.small_girth_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.small_girth_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.small_girth_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.prescribed_girth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.nonsquare_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.dyadicPrimes_card_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.diameter_fourth_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.order_le_pow_diameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.log_order_le_diameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.PadicTree.stabilizer_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.PadicTree.cosetEquivVertex_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.PadicTree.cosetGraph_isTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.PadicTree.cosetGraph_isRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.LPS.padicInt_sqrt_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.LPS.exists_padic_matrix_splitting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.LPSMatrixComparison.unique_padic_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padicPGL_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadicAt_classOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.graphIsoOfLocallyBijectiveToTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_mem_integral_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_orbit_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padic_prime_det_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padic_generator_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadicTreeIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padicDirectionsEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.PadicTree.doubleCosetEquivOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.PadicTree.doubleCosetOrbitGraphIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.arithmeticDoubleCosetIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.padicDoubleCosetIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.padicDoubleCosetIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambda_torsion_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padic_subgroup_torsion_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaOrbitQuotientIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.PadicTree.isOpen_integralProjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.PadicTree.isCompact_integralProjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.PadicTree.compactSpace_quotient_of_finite_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_discrete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.periodic_divisor_coefficient_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_simply_transitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.padic_weighted_adjacency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.padic_weighted_adjacency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_subgroup_discrete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_cocompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.congruence_padic_cocompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.congruence_padic_cocompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

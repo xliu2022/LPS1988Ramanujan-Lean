@@ -1,0 +1,10 @@
+module
+import IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsPaper
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.sectionFive
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.support_diameter
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.independent_and_chromatic
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.labelled_independent
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.labelled_coloring
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.support_diameter
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.printed_diameter_of_power_in_interval
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.hoffman

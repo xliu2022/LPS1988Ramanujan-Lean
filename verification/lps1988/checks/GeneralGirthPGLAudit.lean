@@ -1,0 +1,5 @@
+module
+import IntervalsTuran.OriginalProof.Section2.GeneralGirthPGL
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_girth_lower_bound
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.cayley_order
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_girth_pow_bound

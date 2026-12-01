@@ -1,0 +1,6 @@
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.arbitrarily_large_girth_chromatic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.independence_exponent_of_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,5 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSSmallPrescribedGirth
+#print axioms IntervalsTuran.LPS1988.small_girth_one
+#print axioms IntervalsTuran.LPS1988.small_girth_two_three
+#print axioms IntervalsTuran.LPS1988.small_girth_four

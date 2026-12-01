@@ -1,0 +1,1 @@
+'IntervalsTuran.LPS1988.spectral_moment_eq_tree' depends on axioms: [propext, Classical.choice, Quot.sound]

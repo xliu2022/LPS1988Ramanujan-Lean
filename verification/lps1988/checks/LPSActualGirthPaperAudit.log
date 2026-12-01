@@ -1,0 +1,6 @@
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.independence_actual_girth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.unbounded_actual_girth_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

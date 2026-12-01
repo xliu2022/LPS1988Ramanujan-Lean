@@ -1,0 +1,4 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSPrescribedExponent
+#print axioms IntervalsTuran.LPS1988.exists_residue_in_windows
+#print axioms IntervalsTuran.LPS1988.prescribed_independence_exponent_large

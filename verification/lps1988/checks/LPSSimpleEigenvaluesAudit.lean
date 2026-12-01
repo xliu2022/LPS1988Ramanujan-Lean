@@ -1,0 +1,4 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSSimpleEigenvalues
+#print axioms IntervalsTuran.LPS1988.psl_simple_eigenvalues_of_representation
+#print axioms IntervalsTuran.LPS1988.pgl_simple_eigenvalues_of_representation

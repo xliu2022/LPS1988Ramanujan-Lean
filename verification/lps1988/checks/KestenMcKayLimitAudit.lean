@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.KestenMcKayLimit
+#print axioms IntervalsTuran.LPS1988.kesten_mckay_weak_limit

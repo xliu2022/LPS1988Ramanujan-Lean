@@ -1,0 +1,4 @@
+module
+import IntervalsTuran.OriginalProof.Section2.ProjectiveLineRamanujan
+#print axioms IntervalsTuran.LPS1988.projective_line_psl_of_representation
+#print axioms IntervalsTuran.LPS1988.projective_line_pgl_of_representation

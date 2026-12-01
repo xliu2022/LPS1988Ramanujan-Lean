@@ -1,0 +1,6 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSPadicTopology
+#print axioms IntervalsTuran.LPS1988.PadicTree.isOpen_integralProjective
+#print axioms IntervalsTuran.LPS1988.PadicTree.isCompact_integralProjective
+#print axioms IntervalsTuran.LPS1988.PadicTree.compactSpace_quotient_of_finite_double
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_discrete

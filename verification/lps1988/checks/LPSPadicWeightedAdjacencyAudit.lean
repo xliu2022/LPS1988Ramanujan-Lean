@@ -1,0 +1,4 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSPadicWeightedAdjacency
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.padic_weighted_adjacency
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.padic_weighted_adjacency

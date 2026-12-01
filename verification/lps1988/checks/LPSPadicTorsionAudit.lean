@@ -1,0 +1,4 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSPadicTorsion
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambda_torsion_free
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padic_subgroup_torsion_free

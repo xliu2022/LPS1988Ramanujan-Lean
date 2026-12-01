@@ -1,0 +1,3 @@
+'IntervalsTuran.OriginalProof.Section2.GeneralLPS.trace_hecke_eq_theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

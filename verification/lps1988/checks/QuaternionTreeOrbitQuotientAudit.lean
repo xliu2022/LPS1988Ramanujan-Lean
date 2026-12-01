@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.QuaternionTreeOrbitQuotient
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaOrbitQuotientIso

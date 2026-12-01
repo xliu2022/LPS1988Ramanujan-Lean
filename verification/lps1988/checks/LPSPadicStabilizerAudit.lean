@@ -1,0 +1,4 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSPadicStabilizer
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_mem_integral_iff
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_orbit_injective

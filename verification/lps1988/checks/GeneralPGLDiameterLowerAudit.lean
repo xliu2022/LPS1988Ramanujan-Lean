@@ -1,0 +1,5 @@
+module
+import IntervalsTuran.OriginalProof.Section2.GeneralPGLDiameterLower
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.order_le_pow_diameter_of_connected
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.moore_diameter_bound_of_connected
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.log_order_le_diameter_of_connected

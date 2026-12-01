@@ -1,0 +1,6 @@
+module
+import IntervalsTuran.OriginalProof.Section2.GeneralGirthPSLGraph
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_egirth_lower_bound
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_girth_lower_bound
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.cayley_order
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_isRegular

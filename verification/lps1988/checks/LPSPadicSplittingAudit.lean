@@ -1,0 +1,4 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSPadicSplitting
+#print axioms IntervalsTuran.OriginalProof.Section2.LPS.padicInt_sqrt_neg_one
+#print axioms IntervalsTuran.OriginalProof.Section2.LPS.exists_padic_matrix_splitting

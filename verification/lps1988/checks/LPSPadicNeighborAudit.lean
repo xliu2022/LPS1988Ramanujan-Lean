@@ -1,0 +1,4 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSPadicNeighbor
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padic_prime_det_adj
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padic_generator_adj

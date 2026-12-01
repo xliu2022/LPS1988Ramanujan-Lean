@@ -1,0 +1,5 @@
+module
+import IntervalsTuran.OriginalProof.Section2.PGLOrder
+#print axioms IntervalsTuran.LPS1988.card_pgl_two_zmod
+#print axioms IntervalsTuran.LPS1988.card_projective_line
+#print axioms IntervalsTuran.LPS1988.simple_graph_obstruction_61_5

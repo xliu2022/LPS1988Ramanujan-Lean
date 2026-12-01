@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsDiameter
+#print axioms IntervalsTuran.LPS1988.diameter_of_zeroSum_ramanujan

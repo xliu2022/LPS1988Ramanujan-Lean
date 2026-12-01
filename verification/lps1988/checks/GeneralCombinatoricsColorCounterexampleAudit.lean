@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsColorCounterexample
+#print axioms IntervalsTuran.LPS1988.smallModulus_printed_independence_and_color_false

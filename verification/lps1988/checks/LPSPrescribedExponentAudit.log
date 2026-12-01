@@ -1,0 +1,4 @@
+'IntervalsTuran.LPS1988.exists_residue_in_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.prescribed_independence_exponent_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

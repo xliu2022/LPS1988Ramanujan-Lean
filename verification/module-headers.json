@@ -1,0 +1,128 @@
+{
+  "IntervalsTuran.OriginalProof.Section2.CuspHeckeTateBridge": {
+    "original_sha256": "6511b91649118ac16c313de26763a4f54a2ddd850c4f6721ad4145e3e1dd53ad",
+    "source_sha256": "a94c9cef4634eec4c2a13cc15620a74071bca8cf5f10e83c22ab01cf625066fb",
+    "olean_sha256": "f94ffe08a4253da3ae73715650226788e057fa4765a222e39c31fc0f95258771",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.HeckePolynomialTransfer": {
+    "original_sha256": "bd9cc55bf1667f288f39434c6ffafd18f40d1cb28a7714cafef2415116b94695",
+    "source_sha256": "c364966c77badaa91d8f0849c316af391e8eaf7aa6868d09a449e51aa5f2b037",
+    "olean_sha256": "0a56d0e96a3d988ba8001c032467518f5b6c6338cbe318dc9c9929dc08506ad1",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.PrincipalCharacterRankAssembly": {
+    "original_sha256": "5ea603c1744573220a8ca2c994576f019ab140362c4abc719f90db7a88772d78",
+    "source_sha256": "cfad8698b3fd9cd476891606447b57c73703640062f1e1392ac2a795302d5b88",
+    "olean_sha256": "36a8f2688f24166741ed61dcf4b98137746557081837237981f7197bca7b7099",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.HeckeIntegralModel": {
+    "original_sha256": "8c917092f3e8bf8372fc6b1a7bbc9874260f854619eea132a6bfbc2369a11426",
+    "source_sha256": "2b1e1223796b574045a0a6083ac6d495aae1c239b6b6e5ea3a029166a611ae05",
+    "olean_sha256": "2935c30077644877ab9aba103c7d3721ac596fa99f047c632ddfeb61ab026241",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.HeckePureRoots": {
+    "original_sha256": "3af525d35fa51f9bfad2b6d04fbcf5939cef23ee8b5442ceb9cea73f723732e5",
+    "source_sha256": "81572730169c21ddf7ef3c60e62069df80418fa869018d5681430e84de9b321c",
+    "olean_sha256": "f4a09f31bad7d77da83f0ea4f389832b8e7642ed21d98b4f777adc0fcd0e1f57",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.GammaZeroCuspBoundFromPureTate": {
+    "original_sha256": "659e3a09ebdd12269eb5c432e90cbfef7200dc73c44f6bae9301da72a9c6a363",
+    "source_sha256": "5cc6c51e6ba36a144bc1d4d0295c87dab147c5f8a6f8700a003ef9e8ca452661",
+    "olean_sha256": "f57d38bb82602d5de354b9ba2c7f8bb53eef82e8fa6b42db75745513c2844ddb",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.GammaHPrincipalPeriodReduction": {
+    "original_sha256": "a4dcb1507953fe25fee772492f9678e22f137c26304e97c668994409d580f898",
+    "source_sha256": "e09c82f2f80c5a08d15a9ceb72e0e6b1e6b35fd4f8d815cf71a148c265c9702c",
+    "olean_sha256": "a3a496ce94993d2eefb8364bad16357f12fee25e8c225d3758974ede3f6b57f3",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.PrincipalDimensionFromCanonical": {
+    "original_sha256": "1c53bb615602a2d1b30f8654e9ac57ae62adb8e50212c7cca34a64a762da0c2d",
+    "source_sha256": "98d66078f69fde8c27919bc550924d858e60af78bb2e577d8eaf223476f04d09",
+    "olean_sha256": "b1921be67659cd17f0eb7b4d22e4c990e3240dbfc8174e2f8df17a2981933ff5",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.CuspHeckePolynomialBridge": {
+    "original_sha256": "0d0b39a82a6de6748b4484ac2b8cf21e827278c75426f7a7887c1d50fa4a513c",
+    "source_sha256": "6da9e6d8964f75e608ff1459ef24d77e79ff5833b7f50e2e045c8166a68f8ed1",
+    "olean_sha256": "6a2b5d9aa3fe9ef75b0182496f23d30ddc13ba47f720d22b8e9d1236cefd06ed",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.LPSFromCurvePicardTheorems": {
+    "original_sha256": "a047026bff2ad5b5eb55c3ad50c56f2ef9135dc12aded890257c5648443e34ee",
+    "source_sha256": "7b5d7b3bb8e09e77c8b79e4644332df8c7375e93de4bf31667fd35011d93a09f",
+    "olean_sha256": "6a53d867ac48eb7904a3c4e2a7972d671bc071d4892b5dcf188aebc56a3b2142",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.LPSFromGeometricKernelCounts": {
+    "original_sha256": "1ceec7ad71bab3eda6697cc7bf08db071f123940ef8b4081c447d748c61bdf26",
+    "source_sha256": "5091155ab7648749d8fd258ad483400b4c64cef29b0fd2c7926a8a1e7d612d5c",
+    "olean_sha256": "c5a71465825f78866dd3d6434a8483581e6ce2975010a3a1718c88c099ab1b24",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.LPSFromCurvePicardExistenceAndDegree": {
+    "original_sha256": "0fd75a933a3315989534ffa5108ce86b5a680df1483fb2d92ee598c6dff91add",
+    "source_sha256": "a639fb70f26ab6aaff1cfb3c9d60441de6ae94ae9209542514a4d4af937944ed",
+    "olean_sha256": "a194115b5e4154355f32bcd38fd36e8714bfa618b0d5a3a19293ee468ab1d73a",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.LPSFromPicardModels": {
+    "original_sha256": "61d2dcfb2c1c6359918059384d7823a650c3fff36fde61b15571e02cf6c7f5d4",
+    "source_sha256": "5638fa9f1724f4205277a2ac1da2476980cecf97facab4722d3a75f90fd60c49",
+    "olean_sha256": "19dae9940ca742d37a513da7d4fc026d022535938b9c1c9de930a9898c890a55",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.ActualCuspHeckePolynomial": {
+    "original_sha256": "79360c20475745fa31ce995dbadb25afb60eea55b40690e6191b15f081f93256",
+    "source_sha256": "67eda26c21315e37850f42b0c076fcd7e4c747a94a3f14f643f49e27a7c671bf",
+    "olean_sha256": "7ab800928d914f713ec437c4fb00604d3b23b7da18c32a9d33adc2812bbe18e8",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.PrincipalCuspRankAssembly": {
+    "original_sha256": "ae06d7293b36aec03a8f9f72a55694723ade85751e0dabadccb36061588807a4",
+    "source_sha256": "3d567197ad5cf691a81b8b09890f77da3db80c17a0c01bea7069681c52bd0988",
+    "olean_sha256": "0b12d9cc51f3bece3353e3a45e521844623aefc0860282e43465e7abe9cc0a60",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.PrincipalDimensionTheorem": {
+    "original_sha256": "39b2aa2e0bc8a8bd7015310ba938f58a53ed16ec79495023130a89fdf67420ab",
+    "source_sha256": "776d59c10d5e49fce849e39b290a8a85603b6b6355d8b7c0a8b1f4c4586694e3",
+    "olean_sha256": "855f88b9a40b5a773dacd9bf38ad646398d2c39b3a5869c41f6f3dd60befc942",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.LPSActualPeriodBridge": {
+    "original_sha256": "1b78b85c93b308c6a656b4f7f1ac707c1c86e52c383bc582d3836a6f15299f68",
+    "source_sha256": "1d4665b0160e79600ecb9fe19a12595eb2edf3893b97e2515266aa58d810815e",
+    "olean_sha256": "398def790e4afde455a8e5cde5265f909a429ee9bb4d2e2c71855f56051001a5",
+    "exit_code": 0,
+    "math_checked": true
+  },
+  "IntervalsTuran.OriginalProof.Section2.CuspHeckeGammaHBridge": {
+    "original_sha256": "2d4f16b0286f04bb25400f6b7405880acd84c98b4ec1182706ac2bafddd0450c",
+    "source_sha256": "65a4afda399ddf61009da57dbb2ebe48111c2dc2cf077fdfe84f09295322fdee",
+    "olean_sha256": "3ca517078734e0e961fe761280708e884d87b9e18e00f25fdd244f135a6ae9e9",
+    "exit_code": 0,
+    "math_checked": true
+  }
+}

@@ -1,0 +1,2 @@
+'IntervalsTuran.LPS1988.smallModulus_connected_diameter_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.smallModulus_printed_diameter_false' depends on axioms: [propext, Classical.choice, Quot.sound]

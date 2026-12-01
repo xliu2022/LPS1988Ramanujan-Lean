@@ -1,0 +1,20 @@
+{
+  "source_sha256": "7b5d7b3bb8e09e77c8b79e4644332df8c7375e93de4bf31667fd35011d93a09f",
+  "olean_sha256": "6a53d867ac48eb7904a3c4e2a7972d671bc071d4892b5dcf188aebc56a3b2142",
+  "exit_code": 0,
+  "math_checked": true,
+  "peak_observed_mappings": 22023,
+  "seconds": 13.22,
+  "setup_sha256": "92dca4fda86665e2a662efd95edd096b06719ac5627bdc03d6652ede0bd247aa",
+  "module": "IntervalsTuran.OriginalProof.Section2.LPSFromCurvePicardTheorems",
+  "toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "printed_declarations": [
+    "IntervalsTuran.OriginalProof.Section2.LPS.cayley_spectral_and_generation_from_curve_picard_theorems",
+    "IntervalsTuran.OriginalProof.Section2.LPS.sequence_spectral_and_generation_from_curve_picard_theorems"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

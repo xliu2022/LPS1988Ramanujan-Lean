@@ -1,0 +1,6 @@
+module
+import IntervalsTuran.OriginalProof.Section2.PeriodicDivisorLemma
+#print axioms IntervalsTuran.LPS1988.periodic_divisor_coefficient_lps
+#print axioms IntervalsTuran.LPS1988.periodFiveExample_coefficient
+#print axioms IntervalsTuran.LPS1988.periodFiveExample_normalized_tends_to_zero
+#print axioms IntervalsTuran.LPS1988.periodFiveExample_periodic

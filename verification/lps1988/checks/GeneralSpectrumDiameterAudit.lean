@@ -1,0 +1,5 @@
+module
+import IntervalsTuran.OriginalProof.Section2.GeneralSpectrumDiameter
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.diameter_fourth_power
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.order_le_pow_diameter
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.log_order_le_diameter

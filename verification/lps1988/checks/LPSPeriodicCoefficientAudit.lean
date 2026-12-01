@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSPeriodicCoefficient
+#print axioms IntervalsTuran.LPS1988.periodic_divisor_coefficient_coprime

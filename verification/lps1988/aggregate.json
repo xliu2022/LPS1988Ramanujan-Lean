@@ -1,0 +1,11 @@
+{
+  "module": "IntervalsTuran.OriginalProof.Section2.LPS1988Checked",
+  "exit_code": 0,
+  "source_sha256": "cfb024226fd94f765fd35c12f297e10721cdc39cafae46512f5feef4f94a2f36",
+  "object_sha256": "797f67d15fcfd785c043c2ca97eaefd427e9c0b85a50c53dd0fc4f3e79f01c87",
+  "default_LPS_import_exit_code": 0,
+  "default_LPS_sha256": "ff1afa456db6a6b52e844b4c045dfbfb8f2ed2465d2f3adfbb12add8209bba5a",
+  "public_consumer_command": "lean verification/lps1988/ConsumerAudit.lean",
+  "public_consumer_source_sha256": "83ed6f38bb22baab8077da1606c6f1dd3563c6b20370047c56041ad6bcfeebad",
+  "public_consumer_exit_code": 0
+}

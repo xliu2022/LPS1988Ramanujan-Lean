@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.GeneralSpectrumTrace
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralLPS.trace_hecke_eq_theta

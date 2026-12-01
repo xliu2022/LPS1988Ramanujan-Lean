@@ -1,0 +1,4 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSFamilyPaper
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.arbitrarily_large_girth_chromatic
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.independence_exponent_of_parameters

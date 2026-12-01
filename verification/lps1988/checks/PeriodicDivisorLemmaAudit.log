@@ -1,0 +1,6 @@
+'IntervalsTuran.LPS1988.periodic_divisor_coefficient_lps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.periodFiveExample_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.periodFiveExample_normalized_tends_to_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.LPS1988.periodFiveExample_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]

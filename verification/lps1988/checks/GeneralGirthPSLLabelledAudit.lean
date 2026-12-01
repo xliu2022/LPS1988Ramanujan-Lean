@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.GeneralGirthPSLLabelled
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.labelledGirth_lower_bound

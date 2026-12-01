@@ -1,0 +1,4 @@
+module
+import IntervalsTuran.OriginalProof.Section2.ProjectiveLinePaper
+#print axioms IntervalsTuran.LPS1988.projective_line_square
+#print axioms IntervalsTuran.LPS1988.projective_line_nonsquare

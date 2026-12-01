@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.TreeWalkMoments
+#print axioms IntervalsTuran.LPS1988.catalan_le_closed_walks

@@ -1,0 +1,4 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSSimpleGraphsPaper
+#print axioms IntervalsTuran.LPS1988.ramanujan_simple_pgl
+#print axioms IntervalsTuran.LPS1988.ramanujan_simple_psl

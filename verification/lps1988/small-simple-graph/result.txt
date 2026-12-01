@@ -1,0 +1,9 @@
+order 2448, integer directions 510, distinct generators 510
+no loops; inverse closed; triangle (1, 0, 0, 0), (1, 0, 0, 1), (1, 0, 3, 7)
+two disjoint right cosets of size 136
+side 1: 56628 independent 11-sets containing the anchor; at most 2 further vertices on this side and 7 across
+side 2: 56628 independent 11-sets containing the anchor; at most 2 further vertices on this side and 7 across
+each translate contains at most 20 independent vertices
+alpha <= floor(2448*20/272) = 180
+180^3 = 5832000 <= 2448^2 = 5992704
+seconds 2.03

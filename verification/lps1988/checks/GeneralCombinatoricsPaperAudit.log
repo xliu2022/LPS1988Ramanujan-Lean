@@ -1,0 +1,22 @@
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.sectionFive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.support_diameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.independent_and_chromatic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.labelled_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.labelled_coloring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.support_diameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPGL.printed_diameter_of_power_in_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.hoffman' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+module
+import IntervalsTuran.OriginalProof.Section2.QuaternionLambdaTree
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaGraph_isTree
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaGraph_regular
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambda_infinite

@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.GeneralSpectrumHecke
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralLPS.weightTwoHeckeBound

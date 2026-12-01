@@ -1,0 +1,5 @@
+module
+import IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsLoopWitness
+#print axioms IntervalsTuran.LPS1988.scalarLabel65521_eq_one
+#print axioms IntervalsTuran.LPS1988.smallModulus_no_labelled_coloring
+#print axioms IntervalsTuran.LPS1988.smallModulus_labelled_independent_empty

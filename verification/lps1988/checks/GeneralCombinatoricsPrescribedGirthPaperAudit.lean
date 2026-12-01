@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsPrescribedGirthPaper
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.prescribed_girth

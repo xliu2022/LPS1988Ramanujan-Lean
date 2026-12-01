@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSPadicDirections
+#print axioms IntervalsTuran.OriginalProof.Section2.LPSMatrixComparison.unique_padic_direction

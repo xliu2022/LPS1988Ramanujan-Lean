@@ -1,0 +1,15 @@
+# Independent LPS checkpoint, 2026-11-30. Historical proof namespaces are retained.
+name = "lpsFormalization"
+version = "0.24.0"
+defaultTargets = ["LPS"]
+
+[[lean_lib]]
+name = "LPS"
+
+[[lean_lib]]
+name = "IntervalsTuran"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "065356127b1dc0016f66b7283ce0ce2c4055aa55"

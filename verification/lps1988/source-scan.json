@@ -1,0 +1,5 @@
+{
+  "project_lean_sources": 2468,
+  "matched_sorry_admit_axiom_tokens": 0,
+  "scope": "Published project .lean sources, excluding comments, strings and verification scripts. External packages remain pinned by lake-manifest.json."
+}

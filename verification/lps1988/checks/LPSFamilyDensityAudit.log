@@ -1,0 +1,2 @@
+'IntervalsTuran.LPS1988.psl_family_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.pgl_family_density' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.HighGirthMoments
+#print axioms IntervalsTuran.LPS1988.spectral_moment_eq_tree

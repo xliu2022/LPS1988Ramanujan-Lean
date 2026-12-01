@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsOrdinarySpectrum
+#print axioms IntervalsTuran.LPS1988.alon_proposition_5_2_of_ordinary_spectrum

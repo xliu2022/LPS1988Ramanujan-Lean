@@ -1,0 +1,4 @@
+'IntervalsTuran.LPS1988.psl_projective_line_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalsTuran.LPS1988.schreier_nonconstant_eigenvalue_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

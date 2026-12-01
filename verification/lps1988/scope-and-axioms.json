@@ -1,0 +1,1346 @@
+{
+  "lean": "leanprover/lean4:v4.35.0-rc2",
+  "entry_points": {
+    "IntervalsTuran.OriginalProof.Section2.PeriodicDivisorLemma": {
+      "source_sha256": "0a76b33ac0044384e8ebb8ea4503cb98e1ddd4081253b0d4fb0a70c81251db24",
+      "object_sha256": "f32f0a84d945229efb7e99ecbb8900448e4f4f8ef4936ab816cc79e454565bd5",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.periodic_divisor_coefficient_lps": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.periodFiveExample_coefficient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.periodFiveExample_normalized_tends_to_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.periodFiveExample_periodic": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.PGLOrder": {
+      "source_sha256": "52123c6a63fdf6724a48268d969a166de777b31fb8a31405a32c66237cc74f7a",
+      "object_sha256": "dbfa287bf45ed31f0cfc09e8781a755c212fe9a8ccfdc37f44530daf9c718f65",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.card_pgl_two_zmod": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.card_projective_line": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.simple_graph_obstruction_61_5": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.SchreierSpectrum": {
+      "source_sha256": "c32610429c3a886e48c96aaca9b117b245124a80726f1c0d6d2f97a2bfcd7daf",
+      "object_sha256": "6610b397e54167be55320c920de5d7b07f5a8e93f5d2fcb5c060f14c914d7262",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.psl_projective_line_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.schreier_nonconstant_eigenvalue_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.TreeWalkMoments": {
+      "source_sha256": "0dca9ddc350e05dcfdd18b72ddecf534272f2471d9912a4bba429e6cbcc8500a",
+      "object_sha256": "cca97c0e9d4d3501657df56fabf22aabf860d9abc32b3f2937e90d7fb443799c",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.catalan_le_closed_walks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.AlonBoppana": {
+      "source_sha256": "01248ffa2d7cf74e4740775588b6bc39e921ab5ee81252f5f02779684d31c2e9",
+      "object_sha256": "e1e47959285d703c5d0a72830f9cd45286ab32e782614830b03759e30dcc62d3",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.alon_boppana": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralCombinatorics": {
+      "source_sha256": "b9ce2147308403ddc2cc7a4fd77026bf56265bf80e9a7d433ee64acb44f197ed",
+      "object_sha256": "1ffe9f8d8a645cae384d38cd125236a78fe2160640184549d1081d050d84ed55",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.alon_proposition_5_2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsDiameter": {
+      "source_sha256": "966eba9e5059801ffe2e934b465bae4e33123c699917f2ae23520e79261374f9",
+      "object_sha256": "8c20d73ebff3023ed166f107a8101f699f329f2c4469acef5ae1c3a5e543b1b5",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.diameter_of_zeroSum_ramanujan": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralGirthPGL": {
+      "source_sha256": "874184fcedfcd244f71f74d6e50f769c78442686f3a1ddba1b673e077abb9560",
+      "object_sha256": "282b2badf1e1169178c679e9b2452aeea85d1fae60c36549595120572a7f826d",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_girth_lower_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.cayley_order": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_girth_pow_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralGirthPGLLabelled": {
+      "source_sha256": "cd253f84fd2a7aec392c7d5321c37b4bcc8718082b460ca67cf4b79718f84ec9",
+      "object_sha256": "82ebc978efed43c6841e3838735230d14dd20922fc32adca03b73dcf2db72841",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.labelledGirth_lower_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralGirthPGLBipartite": {
+      "source_sha256": "9e2448643235403f19cc7ee7573ef21932b2e12976f1a93af148a3ccf8c30d0c",
+      "object_sha256": "354fc5f9955a021d8346c3aac87cc48e9c1ccd042f01996ff2b0775420e8bde6",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_bipartite": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralSpectrumTrace": {
+      "source_sha256": "9644abcf33ad5fe8f89a13a10bae177b8b8d165cc1ba288da4dd1e36567f93a0",
+      "object_sha256": "171aff3173df6c4086988eb9b25561b3f8527fb84982fbc65e2ed0ca1eee5808",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralLPS.trace_hecke_eq_theta": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralGirthMatrixComparison": {
+      "source_sha256": "5876c0b9b1e2abe437dc40c33d8bff5193dcd0a4f016b94614d15892fcde3149",
+      "object_sha256": "c97dd258df40bbea16e39c2f30474e816da78ea0fbabd20d340053db9702b42b",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.LPSMatrixComparison.simultaneous_projective_conjugacy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralGirthQuaternionFactorization": {
+      "source_sha256": "3e7a5737fa9f3a7a21b3898bc858597eefc0ee87918c3f2113d4c01249a47aa2",
+      "object_sha256": "33ee8e9cae9219684da69f1d33dd1eea7f63e6a705e51c95737ceca63946e93c",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionFactorization.existsUnique_factorization": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.QuaternionFactorization.parity_factorization_unique": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.QuaternionFactorization.alternating_as_scaled_word": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralGirthPSLGraph": {
+      "source_sha256": "5d3ee3e50d6ec2c0b29ff4518e369b5bf12d003a9324e6a3824ee7996ade482d",
+      "object_sha256": "b17e4a6d0d9ce66c55a374ef70248299c14a53760236971fa9c3f2f40c0b51fc",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_egirth_lower_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_girth_lower_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.cayley_order": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_isRegular": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralGirthPSLLabelled": {
+      "source_sha256": "d063da5732bfc34eb7f492183cb2d5c8100a532a535876b1adcf061c4ac46c2b",
+      "object_sha256": "01a5a1ad19f32d8945bc94715e6a2f6be3ccd0b6cce7b12ea5e61414904a90a7",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.labelledGirth_lower_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.HighGirthMoments": {
+      "source_sha256": "e5a82a6c37a10777270dab99de9f9d007f53a57b6d4174f264870266be4bb159",
+      "object_sha256": "886b9837765c8c13ce75e855a118758b57b4f299500986a7b89f8d9b2f19c5d4",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.spectral_moment_eq_tree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.KestenMcKayMoments": {
+      "source_sha256": "7b577c96617d7bf804bcd76bcdb7aaffe97fdbd64deedf9952da518d8a4d608c",
+      "object_sha256": "06c4dffa0b3077a558643c64690fb3ae4ba83c3301a7deab19b78553490d9106",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.kestenMcKay_moment": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.kestenMcKay_isProbabilityMeasure": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.KestenMcKayLimit": {
+      "source_sha256": "38a773bf3c92690ec09eedca49c7b435835fc0caaf4e94c662ac6db4a712c5a4",
+      "object_sha256": "18f9fa151b857b69b9602b0e1c0602981cd552302600542e33ab62a63153c042",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.kesten_mckay_weak_limit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.ProjectiveLineRamanujan": {
+      "source_sha256": "a9182c324b8b7d2f0154d408b479b2d49d2ded8fcef4b9d22f596d5a60f41e9d",
+      "object_sha256": "5c26cb52c051c4957c497fa23ead0b6c449534a4d02ce5e5248c6ba84e698040",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.projective_line_psl_of_representation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.projective_line_pgl_of_representation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsBipartiteDiameter": {
+      "source_sha256": "e7382924cd3cb7edbcb18e8b14e87c12e41281b32accc3b658c8b32b8ac4e7ab",
+      "object_sha256": "2d17b419a1f923767a57dece806b6beddcb02a375fb0863d0a83dee9c9995503",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.bipartite_diameter_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsCounterexampleExact": {
+      "source_sha256": "6557c17830e9737564adb30751492e67862db617e84a653ef64049ba64807424",
+      "object_sha256": "0ced632e0c59bb35367625b2ee03bb331c3f15f496e22b429efc51dc27346141",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.smallModulus_connected_diameter_two": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.smallModulus_printed_diameter_false": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsColorCounterexample": {
+      "source_sha256": "b20d83c64f03baf4d95030621e64876d4fc11f8731a197ddf1e00bc2cb31eb48",
+      "object_sha256": "5c5a41005889120ff08ed7284dbc97498159efb3d2772d559c9ff6e7149d3cbf",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.smallModulus_printed_independence_and_color_false": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSConstructionCounts": {
+      "source_sha256": "c956b65078092657b8999003f25a48f71fea1d5522b737be831db006b68ca9d4",
+      "object_sha256": "593f451aec32ebd2d9e408cb23fb2a09b4f3e3f95d778971e645cb8db6ea342b",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.jacobi_four_square_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.lps_label_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.psl_degree_counterexample": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.printed_periodic_lemma_false": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.QuaternionLambdaFree": {
+      "source_sha256": "eec26ba7218959434348795602be0f2b7d485779b6442fd68182c10c4dd21bde",
+      "object_sha256": "d783e181921735bab2c7416c04d11b76bc3c51955c16ac0e2a12a0ef4352bcd1",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.card_basis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.freeGroupEquiv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.QuaternionLambdaTree": {
+      "source_sha256": "1c9deba64ad24d239d03a0685d92eeaaf5a2429d5ffb8d782d6b7e19ecabce2e",
+      "object_sha256": "5e4c7013ee08fe0a85746a7ce80a07772e87271e8761ddcb6b2b570391ce1856",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaGraph_isTree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaGraph_regular": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambda_infinite": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.QuaternionLambdaReduction": {
+      "source_sha256": "815d22542006f101e60d65d9b25816297a5e2a9c9232005b2688225a8f6ed66b",
+      "object_sha256": "35b6e1ae5778513561666a9576d7ed812443c72e6d1891b83b5cce5be07487ae",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.class_mem_congruence_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralSpectrumCompositeCongruence": {
+      "source_sha256": "ac05bd2185001963c7daf53ed30c5993a1cea535d5babe18405366740580afac",
+      "object_sha256": "afb7bc6f3248d1551ee6828fd78e5ad079247f27ec26ea5268e0d090c6bc32a4",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.congruence_subgroup_at_modulus": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralSpectrumFormulae": {
+      "source_sha256": "9738a0bf4d389dccebfcd8ce5ed870dc39c8a6d3796abe1eb0acc2cb2c3f54ac",
+      "object_sha256": "e184d01fb48ea762fbdb6354607dcfb1ac46a501972526d5abd8a358118a51ae",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.LabelledHecke.spectral_sum_eq_representation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.representation_main_term": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.representation_main_term": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.odd_representation_number": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSInfiniteFamilies": {
+      "source_sha256": "cd2b1d7bd686e3a7177447bd4f48d85521508bd3d5a90ab13b14f08cf74f8854",
+      "object_sha256": "c6c86af564fa1a986cf40973edf294468a01a6e3bba3087eaf2e4f484ef2be21",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.exists_parameters_gt": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.girth_four_thirds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSFamilyDensity": {
+      "source_sha256": "db4e59db37c20445a209dd8627e682d60766f35f50c26a4c705cc0d8c5d296b7",
+      "object_sha256": "b9e04ec0bd7a594a5df7a1efb4c7c965737e401b7d2f379bdb72c9125f30a8b3",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.psl_family_density": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.pgl_family_density": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsOrdinarySpectrum": {
+      "source_sha256": "e6cc3793d58ef12cd12e2200fca0900b27ecdf190a1aeb738b2fe3372bb5c477",
+      "object_sha256": "a966986401a329bceba8edae34d7f041e50556fb1bf0fa73ec38da87c9e781a3",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.alon_proposition_5_2_of_ordinary_spectrum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSSimpleEigenvalues": {
+      "source_sha256": "4692cd7f4827676761749f8f815b3dc516819af3386411caf49d54d413b05aab",
+      "object_sha256": "ef72eeedd37e98af6b787af402fa8c265f48ecff721afc0bd3214e147e412ba7",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.psl_simple_eigenvalues_of_representation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.pgl_simple_eigenvalues_of_representation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralPGLDiameterLower": {
+      "source_sha256": "0bce3a4c7b010a1796f7ecc583088479f44393ba9774f61edc4df34e46f774af",
+      "object_sha256": "9459c4dc7ca249545719a44dfbe808348286c92b638a14dfc2b62809b464c147",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.order_le_pow_diameter_of_connected": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.moore_diameter_bound_of_connected": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.log_order_le_diameter_of_connected": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.KestenMcKaySupport": {
+      "source_sha256": "3dc1498b11b3d6664393d0549b4ecfac0efa0cf637cd9a74bf873859f880903c",
+      "object_sha256": "bcee3c0aa6822ae331df5840aec1dcfb9f12f9035a193253352c4c81d25aca52",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.kestenMcKay_support": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralSpectrumHecke": {
+      "source_sha256": "89246de938be535b813085483f4dcc30c74c4c76f5c24bb994ea7d868951bc3c",
+      "object_sha256": "7b709167830bfcfe3ea6a775ffd755a52d35360d62d59979caab43f6c0012abb",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralLPS.weightTwoHeckeBound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralSpectrum": {
+      "source_sha256": "ab62d6353e520ceb0349eacdfef7325aa16fd890a0f6bae86b91b837a5667f44",
+      "object_sha256": "1a80326ebd06ba595dd9c01fe7631a511bf44a604d1807aec57e0d9c7ed25980",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralLPS.representation_deviation_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralSpectrumPaper": {
+      "source_sha256": "9db6d380e71d9e0e0ff16f09541a372ee6cec4647ca3abcdd60bc73271164042",
+      "object_sha256": "f38585fbe2ad9ce9288d7fd999f7a4c4b60c810607117131e631d19e1ce38e74",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralLPS.representation_asymptotic": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.weighted_spectrum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.weighted_spectrum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.weighted_generates": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.weighted_generates": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.negative_eigenfunction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralSpectrumPaperGroups": {
+      "source_sha256": "4594358c8936cf9c66cc8b39657a56c0d9dd0bce7979c2de5640b3ba6308268d",
+      "object_sha256": "0cb36d513a23f8ead4efe7b406365faf29cc4f1e2ccf3a9aa8c9024c30b0a4ab",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.lambdaQuotientEquiv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.lambdaQuotientEquiv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.quaternion_image": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.quaternion_reduction_surjective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_connected": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_connected": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_girth_lower_bound_all": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.not_bipartite": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.moore_diameter_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.log_order_le_diameter": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSQuotientGraphPaper": {
+      "source_sha256": "a8a142a47541110d2d9d69ce732443911b738dbda27f6d079ab5fc6dbad3826c",
+      "object_sha256": "bf599aedfacb07f6609e5bffd5c7dab941d3932cd1fac708db2fef2f41ff344c",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.lambdaGraphIso": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.lambdaGraphIso": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.diameter_tree_formula": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.diameter_tree_formula": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSSimpleGraphsPaper": {
+      "source_sha256": "ef335b66a0f2192f84c569de16f3f88667739e75e314a085187697d034934d39",
+      "object_sha256": "4387fe4eb09dd7b62a29326c5a5d7011c52885931c0d8bab29de7a8bd23ac26b",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.ramanujan_simple_pgl": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.ramanujan_simple_psl": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsPaper": {
+      "source_sha256": "f79fd6b22df7a2eeba20e05974413b60601a5920b9428093d15b2d023335f79a",
+      "object_sha256": "fca34ece7bc0af607b970c72c0bb5ede0a59629d91b36e42dbe194759a5cf138",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.sectionFive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.support_diameter": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.independent_and_chromatic": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.labelled_independent": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.labelled_coloring": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.support_diameter": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.printed_diameter_of_power_in_interval": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.hoffman": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.ProjectiveLinePaper": {
+      "source_sha256": "c12e2c9625638dde32b64ea2fcd83e04fbd9e2e36da1e096b2b335b343d76fc8",
+      "object_sha256": "094b5edf0ed873a96f0d2c90d0c9bdf51e58069eaa5a3d44850f0a5cebc2279d",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.projective_line_square": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.projective_line_nonsquare": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSFamilyPaper": {
+      "source_sha256": "1bf7b2ac311bc895a38ce4eadab3ec984d9db120339fde87ae1925d03ae10e3d",
+      "object_sha256": "7d02440b5c0951e85eb9fb8e431b93b3b46e7cb5a61f8f5a272c58a22f197a0f",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.arbitrarily_large_girth_chromatic": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.independence_exponent_of_parameters": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsLoopWitness": {
+      "source_sha256": "bbfb9053af4ae6ba6f733c739dacd61c42b47173822c2e9feb227f747ac02b3f",
+      "object_sha256": "a89c9325349e29f71da71924d0baa6cc2b93f98a72b3bb65b05ae19e4552f01d",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.scalarLabel65521_eq_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.smallModulus_no_labelled_coloring": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.smallModulus_labelled_independent_empty": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.QuaternionIntegerUnits": {
+      "source_sha256": "dc0cbd171b7724d693426e3bdd317d6e39574e1b881d0f7be6732a24dbda82c8",
+      "object_sha256": "4697483e69eb96c75c506b5f7851be7dd848ded6ac80de59d1306509deec1618",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionFactorization.isUnit_iff_signed_axis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSActualGirthPaper": {
+      "source_sha256": "c963a110ec7fb352f7928155be3ca889feb9558f87a9a0f0b6570b2729856a36",
+      "object_sha256": "01ae052078489d4e58ab37ab5621e769095ed466a6e3e03858f2dbe84ff45ef7",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.independence_actual_girth": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.unbounded_actual_girth_independence": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPrescribedExponent": {
+      "source_sha256": "5bb005c2fc92a3222cd63c15592d3ef6f7e006cab5968a6d8d422f7baf679de3",
+      "object_sha256": "e318a0a9b664ae8ca69c370ca145e7a8c0483980318214745d506243342f7b02",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.exists_residue_in_windows": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.prescribed_independence_exponent_large": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPrescribedGirthPaper": {
+      "source_sha256": "f24499a10d3d5f5217d945187f69ff77a9d384904d7315854f52c5bcfaaf45bb",
+      "object_sha256": "8f6acefd38b80b8956f4dc10083f78282e1e2e4a2d5d7c063be7e4816d230191",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.prescribed_independence_exponent": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.regular_prescribed_independence_exponent": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSSmallPrescribedGirth": {
+      "source_sha256": "ce267415b264a787ff0aa4e85db83fff3442890c8ed0cda8e74c976f18697165",
+      "object_sha256": "f7c52e716c68d69ff08fe1acf4241bcba74421dfb692540947eaa9424471bb5a",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.small_girth_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.small_girth_two_three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.small_girth_four": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsPrescribedGirthPaper": {
+      "source_sha256": "c0ca7dfc2b7f23522e3288aa0ab370b2b0acfb2b0315ab880e2e9dd08f6e3b87",
+      "object_sha256": "7fce305ca23999f9d0918eff04fe65eaec9b8a49dedf152fa6f8952c209ae76a",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.prescribed_girth": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralSpectrumSieve": {
+      "source_sha256": "3f5872560094a3a0bb5beef7f6cd968283c09dd03154f4ebc51110b322e15fea",
+      "object_sha256": "1f7125ce632f1485071874e3f79e5f73c312bf41b4b39791b9c63573d9917782",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.nonsquare_sieve": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.DyadicPrimesModFour": {
+      "source_sha256": "0f6bddce34381088ba681d2425126f328fcd152489474e99725e5e4bf5e9d7e4",
+      "object_sha256": "f2310485e213811618ef1cbd1f4e4393edae3cf4dfdc4940c1a56465c2fb9bc4",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.dyadicPrimes_card_pow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.GeneralSpectrumDiameter": {
+      "source_sha256": "ccb212cedfe0f06c69e501e052c1b90f3ed3a8ab266cc61632a3d559900d36a3",
+      "object_sha256": "b6bee28f21861eb3f864585556d73dd1080c453d59f1063c1fd8a3c9dce54830",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.diameter_fourth_power": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.order_le_pow_diameter": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.log_order_le_diameter": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.PadicBruhatTits": {
+      "source_sha256": "46ef61baff58db7da67d589fbbbb5ae3c3a021b44aeccfe84331c20a0b76829c",
+      "object_sha256": "810013834787069e8fc7b409ad7d7a8c01ced01938d3bc6b2e65ac029e52f047",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.PadicTree.stabilizer_standard": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.PadicTree.cosetEquivVertex_mk": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.PadicTree.cosetGraph_isTree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.PadicTree.cosetGraph_isRegular": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPadicSplitting": {
+      "source_sha256": "f34308052c0d590a4a02770bb63a26dd992d3bcdd4c3e1f6f8d528241950fd99",
+      "object_sha256": "181bdfd74d4c7b6d3d1ad88dd220bec4216cba5d4d476716b5ed9ed8231bdf18",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.LPS.padicInt_sqrt_neg_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.LPS.exists_padic_matrix_splitting": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPadicDirections": {
+      "source_sha256": "02a9962ca6dcd6cfa7f688164d4ce4598fbdd2a6c69e0de7d962932c92394c7b",
+      "object_sha256": "359f4ba7e43be52d0e0f2161f0bfc224f42e510e3ceaa45cbd30bbc4d5327413",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.LPSMatrixComparison.unique_padic_direction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPadicEmbedding": {
+      "source_sha256": "64c0c285b4f24c219e90a6767d9d7c953bbea2e15d772b6a26b7436248d301f4",
+      "object_sha256": "17ca5e157251b7793f781399e49a98e323ed667a05df324fcdab06fb6671f229",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padicPGL_eq_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadicAt_classOf": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_injective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.TreeLocalIsomorphism": {
+      "source_sha256": "f70c1ee338440acab74c2f872429ad163b79a50dca17325dd8f12273af794b0b",
+      "object_sha256": "73aaa365d3ca5a5b609f61b0395daf9bf70345be5c2367d22762e0a55d8ca158",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.graphIsoOfLocallyBijectiveToTree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPadicStabilizer": {
+      "source_sha256": "1ad00ee2c8f1ec8557135fb8d02161b37c8540725ae280b6a062cdbc9fccb9fd",
+      "object_sha256": "7bf8134382729c43d583f512bd9d09fbf990a444e2e49a311a5437c29f5f5bb8",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_mem_integral_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_orbit_injective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPadicNeighbor": {
+      "source_sha256": "31e0e9d83aae2804171a05ae833334443dc22bd5f4a7ae6e787575437b993a54",
+      "object_sha256": "0cfb071145b0077b71a9c10d5dfa6a150284da4a939b04ad324fcfb93f886e24",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padic_prime_det_adj": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padic_generator_adj": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPadicTreeOrbit": {
+      "source_sha256": "d46547f6265354eacd804cc3ea57aeb5fedeeb2de5675ea9736bed92d419a581",
+      "object_sha256": "7b4ba080a8fe226f449813540ecaceebd8c91bd1a14306f322001885bbd21941",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadicTreeIso": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padicDirectionsEquiv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.PadicDoubleCosetOrbit": {
+      "source_sha256": "d76ac7e4af7e6ae6952c36c4ea62259023b9834cbff022b0139de88da22183c7",
+      "object_sha256": "6b6142b20b1c346c670a8f4baab805e34c938848ecbf76fd6167aea60e1b3770",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.PadicTree.doubleCosetEquivOrbit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.PadicTree.doubleCosetOrbitGraphIso": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPadicDoubleCoset": {
+      "source_sha256": "1445f6f96fa473f50e85a836764a10e38794f402ed707351ffcb577f34758c92",
+      "object_sha256": "4d147b87b11d70cba9f38e44e6f655ec4ed48d952b0bc541f6622255eeac821e",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.arithmeticDoubleCosetIso": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.padicDoubleCosetIso": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.padicDoubleCosetIso": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPadicTorsion": {
+      "source_sha256": "1408e61e4b25233de77f58d5a096817fa5f55bdeb25c137d2d1e67238710ac02",
+      "object_sha256": "e309980f850cd175bc9f3f0f79d9d802a11fbfa1969cfb360ce2ba1a43b55b98",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambda_torsion_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padic_subgroup_torsion_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.QuaternionTreeOrbitQuotient": {
+      "source_sha256": "e70ce4e0e634858db2deeefb5397dd288d0381729322daa87e82b8bdedb9f96f",
+      "object_sha256": "e47eeabaccd44d960396c8cd53ebd03d7ced952df12c91ea6e04449baf43c737",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaOrbitQuotientIso": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPadicTopology": {
+      "source_sha256": "0699dc0a273425105c743590d172581836269088859760dc6983da8728900b7e",
+      "object_sha256": "a23270583bd92bf8bb2e4c0d9807da6f2e3d6283ae99483313e53bb2e4badc40",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.PadicTree.isOpen_integralProjective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.PadicTree.isCompact_integralProjective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.LPS1988.PadicTree.compactSpace_quotient_of_finite_double": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_discrete": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPeriodicCoefficient": {
+      "source_sha256": "27d9f2b4eb977e19c4dcef8a1149a30d1c34fe7448b28ff009d9bed1361f02be",
+      "object_sha256": "50f15ecec2ee8d7a7020dea9f0c2bb98c2a03a193fea9b8f55ab307aadafae88",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.LPS1988.periodic_divisor_coefficient_coprime": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPadicSimpleTransitivity": {
+      "source_sha256": "290f75584213319d45c15921ae72ac4b2ed86dfcda847c570d10c119dd79476f",
+      "object_sha256": "83f43444cb444f4468799904af98551a866277571bce9c8ebd19e1e0f093aef0",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_simply_transitive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPadicWeightedAdjacency": {
+      "source_sha256": "93a4b3cee80a8d57aef561f5e76cba480790327e145deec2b967f5ad1e929c4b",
+      "object_sha256": "c38c3e1c66fab802b974fdf8565876c8b188b2c8693feb164fc1330f1534ba1e",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.padic_weighted_adjacency": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.padic_weighted_adjacency": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntervalsTuran.OriginalProof.Section2.LPSPadicLattices": {
+      "source_sha256": "f2a0d90dab21820c82e9f1be2ed3ae93083f14e30098267da437daa1acb9446e",
+      "object_sha256": "f4751c735c0be4a0bfcb22845dd140f6996463a9d2a6816f0a0b1e9a2518f71a",
+      "exit_code": 0,
+      "verified_by": "verification/lps1988/ConsumerAudit.lean",
+      "axioms": {
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_subgroup_discrete": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_cocompact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPGL.congruence_padic_cocompact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.congruence_padic_cocompact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  },
+  "interpretation": "Each displayed theorem has precisely the hypotheses in its own Lean statement. Auxiliary conditional lemmas and counterexamples are identified separately in README.md."
+}

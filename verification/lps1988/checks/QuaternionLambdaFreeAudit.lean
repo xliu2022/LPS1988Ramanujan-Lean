@@ -1,0 +1,4 @@
+module
+import IntervalsTuran.OriginalProof.Section2.QuaternionLambdaFree
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.card_basis
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.freeGroupEquiv

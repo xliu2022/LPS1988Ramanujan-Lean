@@ -1,0 +1,6 @@
+module
+import IntervalsTuran.OriginalProof.Section2.LPSPadicLattices
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_subgroup_discrete
+#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_cocompact
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.congruence_padic_cocompact
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.congruence_padic_cocompact

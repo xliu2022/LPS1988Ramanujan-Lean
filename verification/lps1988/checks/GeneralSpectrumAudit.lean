@@ -1,0 +1,3 @@
+module
+import IntervalsTuran.OriginalProof.Section2.GeneralSpectrum
+#print axioms IntervalsTuran.OriginalProof.Section2.GeneralLPS.representation_deviation_bound
