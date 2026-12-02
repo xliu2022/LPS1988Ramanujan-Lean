@@ -1,2 +1,0 @@
-'IntervalsTuran.LPS1988.projective_line_square' depends on axioms: [propext, Classical.choice, Quot.sound]
-'IntervalsTuran.LPS1988.projective_line_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]

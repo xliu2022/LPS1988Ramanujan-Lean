@@ -1,12 +1,12 @@
 module
-import IntervalsTuran.OriginalProof.Section2.GeneralSpectrumPaperGroups
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.lambdaQuotientEquiv
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.lambdaQuotientEquiv
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.quaternion_image
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.quaternion_reduction_surjective
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_connected
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_connected
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.simpleGraph_girth_lower_bound_all
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.not_bipartite
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.moore_diameter_bound
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.log_order_le_diameter
+import LPS1988.OriginalProof.Section2.GeneralSpectrumPaperGroups
+#print axioms LPS1988.OriginalProof.Section2.GeneralPSLAll.lambdaQuotientEquiv
+#print axioms LPS1988.OriginalProof.Section2.GeneralPGL.lambdaQuotientEquiv
+#print axioms LPS1988.OriginalProof.Section2.GeneralPSLAll.quaternion_image
+#print axioms LPS1988.OriginalProof.Section2.GeneralPGL.quaternion_reduction_surjective
+#print axioms LPS1988.OriginalProof.Section2.GeneralPGL.simpleGraph_connected
+#print axioms LPS1988.OriginalProof.Section2.GeneralPSLAll.simpleGraph_connected
+#print axioms LPS1988.OriginalProof.Section2.GeneralPSLAll.simpleGraph_girth_lower_bound_all
+#print axioms LPS1988.OriginalProof.Section2.GeneralPSLAll.not_bipartite
+#print axioms LPS1988.OriginalProof.Section2.GeneralPSLAll.moore_diameter_bound
+#print axioms LPS1988.OriginalProof.Section2.GeneralPGL.log_order_le_diameter

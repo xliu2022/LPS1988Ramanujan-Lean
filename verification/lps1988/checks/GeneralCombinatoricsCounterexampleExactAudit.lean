@@ -1,4 +1,4 @@
 module
-import IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsCounterexampleExact
-#print axioms IntervalsTuran.LPS1988.smallModulus_connected_diameter_two
-#print axioms IntervalsTuran.LPS1988.smallModulus_printed_diameter_false
+import LPS1988.OriginalProof.Section2.GeneralCombinatoricsCounterexampleExact
+#print axioms LPS1988.smallModulus_connected_diameter_two
+#print axioms LPS1988.smallModulus_printed_diameter_false

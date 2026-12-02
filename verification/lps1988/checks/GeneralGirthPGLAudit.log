@@ -1,9 +1,0 @@
-'IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_girth_lower_bound' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'IntervalsTuran.OriginalProof.Section2.GeneralPGL.cayley_order' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_girth_pow_bound' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

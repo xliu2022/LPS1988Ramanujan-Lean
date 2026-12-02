@@ -1,3 +1,3 @@
 module
-import IntervalsTuran.OriginalProof.Section2.GeneralCombinatorics
-#print axioms IntervalsTuran.LPS1988.alon_proposition_5_2
+import LPS1988.OriginalProof.Section2.GeneralCombinatorics
+#print axioms LPS1988.alon_proposition_5_2

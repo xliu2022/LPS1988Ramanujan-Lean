@@ -1,6 +1,0 @@
-'IntervalsTuran.OriginalProof.Section2.GeneralPGL.exists_parameters_gt' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'IntervalsTuran.OriginalProof.Section2.GeneralPGL.girth_four_thirds' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

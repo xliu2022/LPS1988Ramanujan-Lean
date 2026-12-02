@@ -1,3 +1,3 @@
 module
-import IntervalsTuran.OriginalProof.Section2.GeneralSpectrumCompositeCongruence
-#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.congruence_subgroup_at_modulus
+import LPS1988.OriginalProof.Section2.GeneralSpectrumCompositeCongruence
+#print axioms LPS1988.OriginalProof.Section2.QuaternionCongruence.congruence_subgroup_at_modulus

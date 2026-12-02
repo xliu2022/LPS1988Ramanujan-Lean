@@ -1,3 +1,3 @@
 module
-import IntervalsTuran.OriginalProof.Section2.DyadicPrimesModFour
-#print axioms IntervalsTuran.LPS1988.dyadicPrimes_card_pow
+import LPS1988.OriginalProof.Section2.DyadicPrimesModFour
+#print axioms LPS1988.dyadicPrimes_card_pow

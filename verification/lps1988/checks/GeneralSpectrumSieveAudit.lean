@@ -1,3 +1,3 @@
 module
-import IntervalsTuran.OriginalProof.Section2.GeneralSpectrumSieve
-#print axioms IntervalsTuran.LPS1988.nonsquare_sieve
+import LPS1988.OriginalProof.Section2.GeneralSpectrumSieve
+#print axioms LPS1988.nonsquare_sieve

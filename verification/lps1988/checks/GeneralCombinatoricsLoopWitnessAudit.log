@@ -1,5 +1,0 @@
-'IntervalsTuran.LPS1988.scalarLabel65521_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-'IntervalsTuran.LPS1988.smallModulus_no_labelled_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
-'IntervalsTuran.LPS1988.smallModulus_labelled_independent_empty' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

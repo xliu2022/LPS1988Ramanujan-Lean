@@ -1,4 +1,4 @@
 module
-import IntervalsTuran.OriginalProof.Section2.LPSFamilyDensity
-#print axioms IntervalsTuran.LPS1988.psl_family_density
-#print axioms IntervalsTuran.LPS1988.pgl_family_density
+import LPS1988.OriginalProof.Section2.LPSFamilyDensity
+#print axioms LPS1988.psl_family_density
+#print axioms LPS1988.pgl_family_density

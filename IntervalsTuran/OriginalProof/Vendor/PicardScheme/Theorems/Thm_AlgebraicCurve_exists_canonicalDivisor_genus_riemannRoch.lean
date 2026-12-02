@@ -1,2 +1,0 @@
-module
-public import IntervalsTuran.OriginalProof.Vendor.PicardScheme.NativeRiemannRoch

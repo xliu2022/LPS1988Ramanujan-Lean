@@ -1,5 +1,5 @@
 module
-import IntervalsTuran.OriginalProof.Section2.LPSPadicEmbedding
-#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padicPGL_eq_one
-#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadicAt_classOf
-#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_injective
+import LPS1988.OriginalProof.Section2.LPSPadicEmbedding
+#print axioms LPS1988.OriginalProof.Section2.QuaternionCongruence.padicPGL_eq_one
+#print axioms LPS1988.OriginalProof.Section2.QuaternionCongruence.lambdaPadicAt_classOf
+#print axioms LPS1988.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_injective

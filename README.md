@@ -1,6 +1,8 @@
 # LPS 1988《Ramanujan graphs》的 Lean 形式化
 
-论文是 A. Lubotzky、R. Phillips 和 P. Sarnak 的 *Ramanujan graphs*, *Combinatorica* 8 (1988), 261–277。工程使用 Lean 4.35.0-rc2。下表按论文页码列出核验入口。环境锁定文件为 `lean-toolchain` 和 `lake-manifest.json`。每个公开入口的完整名称、源文件校验值和传递公理列在 `verification/lps1988/scope-and-axioms.json`，对应的独立导入检查与原始输出都在 `verification/lps1988/checks/`。
+论文是 A. Lubotzky、R. Phillips 和 P. Sarnak 的 *Ramanujan graphs*, *Combinatorica* 8 (1988), 261–277。工程使用 Lean 4.35.0-rc2。下表按论文页码列出核验入口。环境锁定文件为 `lean-toolchain` 和 `lake-manifest.json`。各公开定理的完整名称、源文件校验值和传递公理列在 [scope-and-axioms.json](verification/lps1988/scope-and-axioms.json)。逐模块导入检查见 [checks/](verification/lps1988/checks/)，全部 156 个声明的原始输出见 [ConsumerAudit.log](verification/lps1988/ConsumerAudit.log)。
+
+在 Lean 中用 `import LPS1988` 导入论文结果。入口是 [LPS1988.lean](LPS1988.lean)，证明位于 [LPS1988/](LPS1988/)。旧代码仍可用 `import LPS` 和原来的 156 个公开定理名。逐个导入内部模块时，把路径前缀 `IntervalsTuran.` 改为 `LPS1988.`。旧定理名如 `IntervalsTuran.LPS1988.alon_boppana`，现在可直接写为 `LPS1988.alon_boppana`。
 
 ## 数学范围
 
@@ -14,7 +16,7 @@
 | §3 和命题 3.3 | Λ(2) 的带符号 p 幂商、自由群和约化。Cayley 图是 p+1 正则无限树。模 q 的像分别是 PSL 或 PGL。Λ(2q) 是约化同态的核，有限商及其 Cayley 图与相应射影群和图同构 | `QuaternionLambdaFree`，`QuaternionLambdaReduction`，`GeneralSpectrumPaperGroups` |
 | 定理 3.4 | 平方剩余分支有 q(q²−1)/2 个顶点、围长至少 2 logₚ q。非剩余分支有 q(q²−1) 个顶点、围长至少 4 logₚ q − logₚ 4。分支的带标签围长定理均无额外大小限制 | `GeneralGirthPSLLabelled`，`GeneralGirthPGLLabelled`，`GeneralGirthPSLGraph`，`GeneralGirthPGL` |
 | 定理 4.1 | 两支带标签 Cayley 图均连通，非平凡本征值满足绝对值 ≤2√p。PSL 的平凡本征值为 p+1，PGL 的为 ±(p+1)，各重数为 1 | `GeneralSpectrumPaper` 的 `weighted_spectrum` 和 `weighted_generates` |
-| 命题 4.2 | Alon–Boppana 下界。在固定度数、顶点数足够大时，去掉任意固定数目的谱指标，仍有本征值的绝对值超过任何预先指定的 r<2√(度数−1)，其中 r≥0 | `IntervalsTuran.LPS1988.alon_boppana` |
+| 命题 4.2 | Alon–Boppana 下界。在固定度数、顶点数足够大时，去掉任意固定数目的谱指标，仍有本征值的绝对值超过任何预先指定的 r<2√(度数−1)，其中 r≥0 | `LPS1988.alon_boppana` |
 | 命题 4.3 | 任意围长趋于无穷的固定度正则简单图序列，其经验谱对每个连续测试函数收敛到原文的显式 Kesten–McKay 密度，并确定其测度支撑。包括度数为 2。另有两个具体 LPS 图族 q→∞ 的推论 | `KestenMcKayLimit`，`LPSFamilyDensity` |
 | 引理 4.4（第 272 页） | 周期与 p 互素时的结论，以及印刷版缺少条件时的反例。应用中的实际周期 4q² 满足所需条件 | `PeriodicDivisorLemma`，`LPSConstructionCounts` |
 | 定理 4.4（第 274 页） | 两支作用在实际有限域射影直线上的 Schreier 图有 q+1 个顶点、p+1 个标签、连通、非二部，所有非常数本征函数满足同一谱界 | `ProjectiveLinePaper` |
@@ -31,7 +33,7 @@
 
 引言第 263 页的结论允许事先指定围长下限。`prescribed_independence_exponent` 证明，对每个正整数 g，存在普通 PSL 底图，其围长至少为 g，独立数至多为 n^{1−1/(3g)}。当 g≥2 时，`regular_prescribed_independence_exponent` 还保证底图确有 p+1 个不同的邻点。当 g≥5 时，`prescribed_independence_exponent_large` 允许把 p 和 q 同时取得任意大。证明利用模 4 的等差数列素数定理和有限二次特征和估计，在两个给定区间内选出合适的素数。g=1 的单独证人取 p=89、q=5，底图合并了重边。包内的 Python 整数穷举（`verification/lps1988/small-simple-graph/`）还核验了一个例子。(p,q)=(509,17) 给出 2448 个顶点的 510 正则简单图，独立数至多 180，且 180³ ≤ 2448²。此加强例单独由脚本核验。此外，`prescribed_girth` 固定 p=5，对一切充分大的 g 给出同一指数。
 
-本工程按数学命题组织证明。模形式、Picard 群、Hecke 算子以及四平方表示数使用已有的形式化结果。对于平方剩余分支，`GeneralSpectrumDiameter` 从两个具体的四元数代表元还推出 q⁴ ≤ 16pᴰ，其中 D 为底图直径。局部解释中，Hamilton 四元数在 ℚₚ 上的分裂使用 Hensel 引理。Λ(2) 的忠实射影像是离散子群，其子群无挠。Λ(2) 和两支的 Λ(2q) 在局部群中的商空间均紧。PGL₂(ℤₚ) 在 PGL₂(ℚₚ) 中的像既紧又开。格的位似类上的树使用 Ludwig 和 Merten 的形式化，归属、锁定版本与许可证见 `IntervalsTuran/OriginalProof/Vendor/BruhatTits/UPSTREAM.md`。完整双陪集图识别见上表。关于其他算术群的一般自守形式理论、历史优先权和引述的备选证明路线，均未作逐句形式化。
+本工程按数学命题组织证明。模形式、Picard 群、Hecke 算子以及四平方表示数使用已有的形式化结果。对于平方剩余分支，`GeneralSpectrumDiameter` 从两个具体的四元数代表元还推出 q⁴ ≤ 16pᴰ，其中 D 为底图直径。局部解释中，Hamilton 四元数在 ℚₚ 上的分裂使用 Hensel 引理。Λ(2) 的忠实射影像是离散子群，其子群无挠。Λ(2) 和两支的 Λ(2q) 在局部群中的商空间均紧。PGL₂(ℤₚ) 在 PGL₂(ℚₚ) 中的像既紧又开。格的位似类上的树使用 Ludwig 和 Merten 的形式化，归属、锁定版本与许可证见 `LPS1988/OriginalProof/Vendor/BruhatTits/UPSTREAM.md`。完整双陪集图识别见上表。关于其他算术群的一般自守形式理论、历史优先权和引述的备选证明路线，均未作逐句形式化。
 
 ## Palomar 登记范围
 
@@ -53,8 +55,7 @@ lake comparator --config comparator.json
 
 ```sh
 lake exe cache get
-lake build +IntervalsTuran.OriginalProof.Section2.LPS1988Checked:olean
-lake build +LPS:olean
+lake build +LPS1988:olean
 lake env lean verification/lps1988/ConsumerAudit.lean
 lake env lean verification/lps1988/checks/GeneralSpectrumPaperAudit.lean
 lake env lean verification/lps1988/checks/KestenMcKayLimitAudit.lean
@@ -62,6 +63,6 @@ lake env lean verification/lps1988/checks/GeneralCombinatoricsCounterexampleExac
 sha256sum -c SHA256SUMS
 ```
 
-整包的公开导入检查在 `verification/lps1988/ConsumerAudit.lean` 和同名日志，`dependency-closure.json` 记录从 `LPS` 可达的项目模块数量，`source-scan.json` 分别记录证明源码中的占位符及 Challenge 的两处题面占位符，`aggregate.json` 记录原发布入口的编译结果。可运行 `python3 verification/lps1988/scan_lps_sources.py .` 重做源码扫描。公开导入入口为 `LPS`，上表列出的结果也可通过 `IntervalsTuran.OriginalProof.Section2.LPS1988Checked` 导入。文件名对应的模块均在 `IntervalsTuran/OriginalProof/Section2/`。建议从表中的声明和 `checks/` 开始阅读。带 `_of_representation` 的中间定理把表示数估计作为参数。上表列出的最终谱定理已证明这个估计。核验文件中的 `#print axioms` 会递归报告依赖，最终声明使用的公理限于 Lean 的 `propext`、`Classical.choice`、`Quot.sound`。
+整包的公开导入检查在 `verification/lps1988/ConsumerAudit.lean` 和同名日志，`dependency-closure.json` 记录从 `LPS1988` 可达的项目模块数量，`source-scan.json` 记录证明源码的扫描结果及 Challenge 的两处题面占位符，`aggregate.json` 记录公开入口的编译结果。可运行 `python3 verification/lps1988/scan_lps_sources.py .` 重做源码扫描。表中的源模块位于 [OriginalProof/Section2](LPS1988/OriginalProof/Section2/)。带 `_of_representation` 的中间定理把表示数估计作为参数。上表列出的最终谱定理已证明这个估计。核验文件中的 `#print axioms` 会递归报告依赖，最终声明使用的公理限于 Lean 的 `propext`、`Classical.choice`、`Quot.sound`。
 
-`BUILD-INPUTS.json` 和 `SOURCE-MODULES.tsv` 对应本次发布。固定 p=137 的早期记录保存在 `verification/verified.json` 与 `verification/fixed137-baseline/`。该目录中的 JSON 和 TSV 保留当时的哈希。归档入口 `LPS.lean` 已补上 `module` 并把原导入改为公开导入。许可证和上游归属见 `LICENSE`、`NOTICE` 、`third-party/` 和 `IntervalsTuran/OriginalProof/Vendor/BruhatTits/UPSTREAM.md`。根目录 NOTICE 带有早期发布的时间信息。
+`BUILD-INPUTS.json` 和 `SOURCE-MODULES.tsv` 列出本次发布的构建输入和源码校验值。许可证和上游归属见 `LICENSE`、`NOTICE`、`third-party/` 和 [Bruhat–Tits 来源说明](LPS1988/OriginalProof/Vendor/BruhatTits/UPSTREAM.md)。根目录的 `NOTICE` 记录了早期版本的来源与当时的工作进度。

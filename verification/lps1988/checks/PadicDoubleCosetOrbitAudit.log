@@ -1,2 +1,0 @@
-'IntervalsTuran.LPS1988.PadicTree.doubleCosetEquivOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
-'IntervalsTuran.LPS1988.PadicTree.doubleCosetOrbitGraphIso' depends on axioms: [propext, Classical.choice, Quot.sound]

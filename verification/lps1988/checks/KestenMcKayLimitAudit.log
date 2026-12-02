@@ -1,1 +1,0 @@
-'IntervalsTuran.LPS1988.kesten_mckay_weak_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

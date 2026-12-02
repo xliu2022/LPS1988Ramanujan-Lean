@@ -1,3 +1,3 @@
 module
-import IntervalsTuran.OriginalProof.Section2.QuaternionLambdaReduction
-#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.class_mem_congruence_iff
+import LPS1988.OriginalProof.Section2.QuaternionLambdaReduction
+#print axioms LPS1988.OriginalProof.Section2.QuaternionCongruence.class_mem_congruence_iff

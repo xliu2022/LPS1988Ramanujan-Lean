@@ -38,7 +38,7 @@ related_formalizations:
       The quaternion coordinates, finite norm shells, matrix reduction and
       several theta-series and Hecke arguments use this Apache-2.0 development.
       The Challenge restates the coordinate and shell definitions. The source
-      manifests are under IntervalsTuran/OriginalProof/Vendor/.
+      manifests are under LPS1988/OriginalProof/Vendor/.
   - id: "https://github.com/TianyiPeng/fermats-last-theorem/tree/9e5f05a13048588eeef806e16f4cb2161801bc8a"
     relationship: adapts
     note: >-
@@ -88,6 +88,7 @@ review:
     Codex compared both recorded statements with the construction and Theorem
     4.1 in the paper, and checked the right-translation convention and the two
     exceptional-eigenvalue lists against GeneralSpectrumPaper.lean.
-    The original release's transitive axiom logs are in verification/lps1988/.
+    The public declarations' transitive axioms are recorded in
+    verification/lps1988/ConsumerAudit.log.
     The supplied snapshot contains no record of independent human review of
     the Lean proof.

@@ -4,7 +4,7 @@ module
 Portions copyright (c) 2026 QudeLeap. Released under Apache 2.0.
 Quaternion coordinates, finite enumeration and reduction are adapted from
 QudeLeap/Lean-QECert at c0ff74952c65b48e2ba5430fc4dfa4459d120440.
-The corresponding sources and licence are in IntervalsTuran/OriginalProof/Vendor/QECertTheta.
+The corresponding sources and licence are in LPS1988/OriginalProof/Vendor/QECertTheta.
 -/
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2

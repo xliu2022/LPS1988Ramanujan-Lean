@@ -1,7 +1,7 @@
 module
 
 public import Mathlib.Order.Lattice.Nat
-public import IntervalsTuran.OriginalProof.Section2.GeneralSpectrumPaper
+public import LPS1988.OriginalProof.Section2.GeneralSpectrumPaper
 
 /-! # Proofs of the square and nonsquare branches of LPS Theorem 4.1 -/
 
@@ -46,7 +46,7 @@ noncomputable def adjacency {p : ℕ} {G : Type} [Group G] (label : LPSGenerator
     change (∑ t, c * f (x * label t)) = c * ∑ t, f (x * label t)
     exact (Finset.mul_sum ..).symm
 
-open IntervalsTuran.OriginalProof.Section2
+open LPS1988.OriginalProof.Section2
 
 private theorem splittingIndex_eq (q : ℕ) [Fact q.Prime] :
     splittingIndex q = lpsEffectiveResiduePairIndex q := by

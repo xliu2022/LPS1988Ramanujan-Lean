@@ -1,3 +1,0 @@
-'IntervalsTuran.OriginalProof.Section2.QuaternionFactorization.isUnit_iff_signed_axis' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

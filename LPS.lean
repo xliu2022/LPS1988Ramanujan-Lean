@@ -1,2 +1,120 @@
 module
-public import IntervalsTuran.OriginalProof.Section2.LPS1988Checked
+
+public import LPS1988
+
+/-! Compatibility aliases for the 156 public results available through `import LPS`. -/
+
+public section
+
+namespace IntervalsTuran.LPS1988
+
+export _root_.LPS1988 (
+  alon_boppana alon_proposition_5_2 alon_proposition_5_2_of_ordinary_spectrum
+  bipartite_diameter_bound card_pgl_two_zmod card_projective_line catalan_le_closed_walks
+  diameter_of_zeroSum_ramanujan dyadicPrimes_card_pow exists_residue_in_windows
+  graphIsoOfLocallyBijectiveToTree jacobi_four_square_count kestenMcKay_isProbabilityMeasure
+  kestenMcKay_moment kestenMcKay_support kesten_mckay_weak_limit lps_label_count
+  nonsquare_sieve periodFiveExample_coefficient periodFiveExample_normalized_tends_to_zero
+  periodFiveExample_periodic periodic_divisor_coefficient_coprime
+  periodic_divisor_coefficient_lps pgl_family_density pgl_simple_eigenvalues_of_representation
+  prescribed_independence_exponent prescribed_independence_exponent_large
+  printed_periodic_lemma_false projective_line_nonsquare projective_line_pgl_of_representation
+  projective_line_psl_of_representation projective_line_square psl_degree_counterexample
+  psl_family_density psl_projective_line_bound psl_simple_eigenvalues_of_representation
+  ramanujan_simple_pgl ramanujan_simple_psl regular_prescribed_independence_exponent
+  scalarLabel65521_eq_one schreier_nonconstant_eigenvalue_bound simple_graph_obstruction_61_5
+  smallModulus_connected_diameter_two smallModulus_labelled_independent_empty
+  smallModulus_no_labelled_coloring smallModulus_printed_diameter_false
+  smallModulus_printed_independence_and_color_false small_girth_four small_girth_one
+  small_girth_two_three spectral_moment_eq_tree)
+
+end IntervalsTuran.LPS1988
+
+namespace IntervalsTuran.LPS1988.PadicTree
+
+export _root_.LPS1988.PadicTree (
+  compactSpace_quotient_of_finite_double cosetEquivVertex_mk cosetGraph_isRegular
+  cosetGraph_isTree doubleCosetEquivOrbit doubleCosetOrbitGraphIso
+  isCompact_integralProjective isOpen_integralProjective stabilizer_standard)
+
+end IntervalsTuran.LPS1988.PadicTree
+
+namespace IntervalsTuran.OriginalProof.Section2.GeneralLPS
+
+export _root_.LPS1988.OriginalProof.Section2.GeneralLPS (
+  representation_asymptotic representation_deviation_bound trace_hecke_eq_theta
+  weightTwoHeckeBound)
+
+end IntervalsTuran.OriginalProof.Section2.GeneralLPS
+
+namespace IntervalsTuran.OriginalProof.Section2.GeneralPGL
+
+export _root_.LPS1988.OriginalProof.Section2.GeneralPGL (
+  cayley_order congruence_padic_cocompact diameter_tree_formula exists_parameters_gt
+  girth_four_thirds labelledGirth_lower_bound lambdaGraphIso lambdaQuotientEquiv
+  log_order_le_diameter log_order_le_diameter_of_connected negative_eigenfunction
+  odd_representation_number order_le_pow_diameter_of_connected padicDoubleCosetIso
+  padic_weighted_adjacency printed_diameter_of_power_in_interval
+  quaternion_reduction_surjective representation_main_term simpleGraph_bipartite
+  simpleGraph_connected simpleGraph_girth_lower_bound simpleGraph_girth_pow_bound
+  support_diameter weighted_generates weighted_spectrum)
+
+end IntervalsTuran.OriginalProof.Section2.GeneralPGL
+
+namespace IntervalsTuran.OriginalProof.Section2.GeneralPSLAll
+
+export _root_.LPS1988.OriginalProof.Section2.GeneralPSLAll (
+  arbitrarily_large_girth_chromatic cayley_order congruence_padic_cocompact
+  diameter_fourth_power diameter_tree_formula hoffman independence_actual_girth
+  independence_exponent_of_parameters independent_and_chromatic labelledGirth_lower_bound
+  labelled_coloring labelled_independent lambdaGraphIso lambdaQuotientEquiv
+  log_order_le_diameter moore_diameter_bound moore_diameter_bound_of_connected not_bipartite
+  order_le_pow_diameter padicDoubleCosetIso padic_weighted_adjacency prescribed_girth
+  quaternion_image representation_main_term sectionFive simpleGraph_connected
+  simpleGraph_egirth_lower_bound simpleGraph_girth_lower_bound
+  simpleGraph_girth_lower_bound_all simpleGraph_isRegular support_diameter
+  unbounded_actual_girth_independence weighted_generates weighted_spectrum)
+
+end IntervalsTuran.OriginalProof.Section2.GeneralPSLAll
+
+namespace IntervalsTuran.OriginalProof.Section2.LPS
+
+export _root_.LPS1988.OriginalProof.Section2.LPS (
+  exists_padic_matrix_splitting padicInt_sqrt_neg_one)
+
+end IntervalsTuran.OriginalProof.Section2.LPS
+
+namespace IntervalsTuran.OriginalProof.Section2.LPSMatrixComparison
+
+export _root_.LPS1988.OriginalProof.Section2.LPSMatrixComparison (
+  simultaneous_projective_conjugacy unique_padic_direction)
+
+end IntervalsTuran.OriginalProof.Section2.LPSMatrixComparison
+
+namespace IntervalsTuran.OriginalProof.Section2.LabelledHecke
+
+export _root_.LPS1988.OriginalProof.Section2.LabelledHecke (
+  spectral_sum_eq_representation)
+
+end IntervalsTuran.OriginalProof.Section2.LabelledHecke
+
+namespace IntervalsTuran.OriginalProof.Section2.QuaternionCongruence
+
+export _root_.LPS1988.OriginalProof.Section2.QuaternionCongruence (
+  arithmeticDoubleCosetIso card_basis class_mem_congruence_iff congruence_subgroup_at_modulus
+  freeGroupEquiv lambdaGraph_isTree lambdaGraph_regular lambdaOrbitQuotientIso
+  lambdaPadicAt_classOf lambdaPadicTreeIso lambdaPadic_cocompact lambdaPadic_discrete
+  lambdaPadic_injective lambdaPadic_mem_integral_iff lambdaPadic_orbit_injective
+  lambdaPadic_simply_transitive lambdaPadic_subgroup_discrete lambda_infinite
+  lambda_torsion_free padicDirectionsEquiv padicPGL_eq_one padic_generator_adj
+  padic_prime_det_adj padic_subgroup_torsion_free)
+
+end IntervalsTuran.OriginalProof.Section2.QuaternionCongruence
+
+namespace IntervalsTuran.OriginalProof.Section2.QuaternionFactorization
+
+export _root_.LPS1988.OriginalProof.Section2.QuaternionFactorization (
+  alternating_as_scaled_word existsUnique_factorization isUnit_iff_signed_axis
+  parity_factorization_unique)
+
+end IntervalsTuran.OriginalProof.Section2.QuaternionFactorization

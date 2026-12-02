@@ -1,4 +1,4 @@
 module
-import IntervalsTuran.OriginalProof.Section2.LPSActualGirthPaper
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.independence_actual_girth
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.unbounded_actual_girth_independence
+import LPS1988.OriginalProof.Section2.LPSActualGirthPaper
+#print axioms LPS1988.OriginalProof.Section2.GeneralPSLAll.independence_actual_girth
+#print axioms LPS1988.OriginalProof.Section2.GeneralPSLAll.unbounded_actual_girth_independence

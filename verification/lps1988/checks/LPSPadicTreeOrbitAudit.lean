@@ -1,4 +1,4 @@
 module
-import IntervalsTuran.OriginalProof.Section2.LPSPadicTreeOrbit
-#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadicTreeIso
-#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padicDirectionsEquiv
+import LPS1988.OriginalProof.Section2.LPSPadicTreeOrbit
+#print axioms LPS1988.OriginalProof.Section2.QuaternionCongruence.lambdaPadicTreeIso
+#print axioms LPS1988.OriginalProof.Section2.QuaternionCongruence.padicDirectionsEquiv

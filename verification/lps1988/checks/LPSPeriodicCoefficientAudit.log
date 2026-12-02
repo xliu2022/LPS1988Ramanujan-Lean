@@ -1,1 +1,0 @@
-'IntervalsTuran.LPS1988.periodic_divisor_coefficient_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]

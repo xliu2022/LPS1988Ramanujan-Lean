@@ -1,3 +1,0 @@
-'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.prescribed_girth' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

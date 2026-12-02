@@ -1,2 +1,0 @@
-'IntervalsTuran.LPS1988.ramanujan_simple_pgl' depends on axioms: [propext, Classical.choice, Quot.sound]
-'IntervalsTuran.LPS1988.ramanujan_simple_psl' depends on axioms: [propext, Classical.choice, Quot.sound]

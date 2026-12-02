@@ -1,4 +1,4 @@
 module
-import IntervalsTuran.OriginalProof.Section2.KestenMcKayMoments
-#print axioms IntervalsTuran.LPS1988.kestenMcKay_moment
-#print axioms IntervalsTuran.LPS1988.kestenMcKay_isProbabilityMeasure
+import LPS1988.OriginalProof.Section2.KestenMcKayMoments
+#print axioms LPS1988.kestenMcKay_moment
+#print axioms LPS1988.kestenMcKay_isProbabilityMeasure

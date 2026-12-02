@@ -1,3 +1,0 @@
-'IntervalsTuran.OriginalProof.Section2.GeneralPGL.labelledGirth_lower_bound' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

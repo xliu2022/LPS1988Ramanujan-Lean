@@ -1,7 +1,8 @@
 {
-  "entry": "LPS",
+  "entry": "LPS1988",
   "reachable_project_modules": 2457,
   "all_reachable_sources_present": true,
   "all_reachable_native_objects_present_in_verified_build": true,
-  "external_dependencies": "Pinned by lake-manifest.json and lean-toolchain."
+  "external_dependencies": "Pinned by lake-manifest.json and lean-toolchain.",
+  "verified_object_extension": ".olean"
 }

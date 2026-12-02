@@ -1,4 +1,4 @@
 module
-import IntervalsTuran.OriginalProof.Section2.LPSInfiniteFamilies
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.exists_parameters_gt
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.girth_four_thirds
+import LPS1988.OriginalProof.Section2.LPSInfiniteFamilies
+#print axioms LPS1988.OriginalProof.Section2.GeneralPGL.exists_parameters_gt
+#print axioms LPS1988.OriginalProof.Section2.GeneralPGL.girth_four_thirds

@@ -1,3 +1,3 @@
 module
-import IntervalsTuran.OriginalProof.Section2.GeneralCombinatoricsBipartiteDiameter
-#print axioms IntervalsTuran.LPS1988.bipartite_diameter_bound
+import LPS1988.OriginalProof.Section2.GeneralCombinatoricsBipartiteDiameter
+#print axioms LPS1988.bipartite_diameter_bound

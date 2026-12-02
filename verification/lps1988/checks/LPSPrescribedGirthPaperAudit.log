@@ -1,4 +1,0 @@
-'IntervalsTuran.LPS1988.prescribed_independence_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
-'IntervalsTuran.LPS1988.regular_prescribed_independence_exponent' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

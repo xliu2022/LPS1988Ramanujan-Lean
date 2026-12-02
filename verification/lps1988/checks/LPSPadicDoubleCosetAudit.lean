@@ -1,5 +1,5 @@
 module
-import IntervalsTuran.OriginalProof.Section2.LPSPadicDoubleCoset
-#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.arithmeticDoubleCosetIso
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.padicDoubleCosetIso
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.padicDoubleCosetIso
+import LPS1988.OriginalProof.Section2.LPSPadicDoubleCoset
+#print axioms LPS1988.OriginalProof.Section2.QuaternionCongruence.arithmeticDoubleCosetIso
+#print axioms LPS1988.OriginalProof.Section2.GeneralPGL.padicDoubleCosetIso
+#print axioms LPS1988.OriginalProof.Section2.GeneralPSLAll.padicDoubleCosetIso

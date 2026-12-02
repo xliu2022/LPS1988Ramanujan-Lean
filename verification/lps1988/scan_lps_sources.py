@@ -44,7 +44,8 @@ def project_sources(path):
     excluded = {".git", ".lake", "verification"}
     if path.is_dir():
         for parent, directories, files in os.walk(path):
-            directories[:] = sorted(name for name in directories if name not in excluded)
+            ignored = excluded | {"old"} if Path(parent) == path else excluded
+            directories[:] = sorted(name for name in directories if name not in ignored)
             for name in sorted(files):
                 if name.endswith(".lean"):
                     file = Path(parent, name)
@@ -61,7 +62,7 @@ def project_sources(path):
             if name.suffix != ".lean" or not name.is_relative_to(root):
                 continue
             relative = name.relative_to(root)
-            if excluded.isdisjoint(relative.parts):
+            if relative.parts[0] != "old" and excluded.isdisjoint(relative.parts):
                 yield relative.as_posix(), archive.read(name.as_posix()).decode("utf-8")
 
 
@@ -82,6 +83,6 @@ if __name__ == "__main__":
         "matched_sorry_admit_axiom_tokens": len(challenge_hits) + sum(map(len, proof_hits.values())),
         "proof_source_hits": proof_hits,
         "challenge_tokens": challenge_hits,
-        "scope": "Project sources outside .git, .lake and verification. Counts sorry, admit and axiom outside comments and strings."
+        "scope": "Project sources outside .git, .lake, verification and the top-level local old/ archive. Counts sorry, admit and axiom outside comments and strings."
     }, indent=2))
     sys.exit(bool(proof_hits))

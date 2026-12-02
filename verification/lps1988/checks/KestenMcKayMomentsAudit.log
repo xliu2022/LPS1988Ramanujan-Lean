@@ -1,2 +1,0 @@
-'IntervalsTuran.LPS1988.kestenMcKay_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
-'IntervalsTuran.LPS1988.kestenMcKay_isProbabilityMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]

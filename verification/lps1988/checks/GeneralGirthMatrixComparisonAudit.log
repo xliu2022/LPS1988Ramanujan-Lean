@@ -1,3 +1,0 @@
-'IntervalsTuran.OriginalProof.Section2.LPSMatrixComparison.simultaneous_projective_conjugacy' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

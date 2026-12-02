@@ -1,5 +1,5 @@
 module
-import IntervalsTuran.OriginalProof.Section2.GeneralGirthQuaternionFactorization
-#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionFactorization.existsUnique_factorization
-#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionFactorization.parity_factorization_unique
-#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionFactorization.alternating_as_scaled_word
+import LPS1988.OriginalProof.Section2.GeneralGirthQuaternionFactorization
+#print axioms LPS1988.OriginalProof.Section2.QuaternionFactorization.existsUnique_factorization
+#print axioms LPS1988.OriginalProof.Section2.QuaternionFactorization.parity_factorization_unique
+#print axioms LPS1988.OriginalProof.Section2.QuaternionFactorization.alternating_as_scaled_word

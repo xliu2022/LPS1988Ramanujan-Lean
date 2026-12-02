@@ -1,3 +1,3 @@
 module
-import IntervalsTuran.OriginalProof.Section2.KestenMcKaySupport
-#print axioms IntervalsTuran.LPS1988.kestenMcKay_support
+import LPS1988.OriginalProof.Section2.KestenMcKaySupport
+#print axioms LPS1988.kestenMcKay_support

@@ -1,9 +1,0 @@
-'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.diameter_fourth_power' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.order_le_pow_diameter' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.log_order_le_diameter' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

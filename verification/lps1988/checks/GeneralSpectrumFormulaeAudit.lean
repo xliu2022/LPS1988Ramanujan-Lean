@@ -1,6 +1,6 @@
 module
-import IntervalsTuran.OriginalProof.Section2.GeneralSpectrumFormulae
-#print axioms IntervalsTuran.OriginalProof.Section2.LabelledHecke.spectral_sum_eq_representation
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPSLAll.representation_main_term
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.representation_main_term
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.odd_representation_number
+import LPS1988.OriginalProof.Section2.GeneralSpectrumFormulae
+#print axioms LPS1988.OriginalProof.Section2.LabelledHecke.spectral_sum_eq_representation
+#print axioms LPS1988.OriginalProof.Section2.GeneralPSLAll.representation_main_term
+#print axioms LPS1988.OriginalProof.Section2.GeneralPGL.representation_main_term
+#print axioms LPS1988.OriginalProof.Section2.GeneralPGL.odd_representation_number

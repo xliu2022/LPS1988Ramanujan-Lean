@@ -1,4 +1,4 @@
 module
-import IntervalsTuran.OriginalProof.Section2.SchreierSpectrum
-#print axioms IntervalsTuran.LPS1988.psl_projective_line_bound
-#print axioms IntervalsTuran.LPS1988.schreier_nonconstant_eigenvalue_bound
+import LPS1988.OriginalProof.Section2.SchreierSpectrum
+#print axioms LPS1988.psl_projective_line_bound
+#print axioms LPS1988.schreier_nonconstant_eigenvalue_bound

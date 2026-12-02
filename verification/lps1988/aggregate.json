@@ -1,11 +1,14 @@
 {
-  "module": "IntervalsTuran.OriginalProof.Section2.LPS1988Checked",
+  "module": "LPS1988.OriginalProof.Section2.LPS1988Checked",
   "exit_code": 0,
-  "source_sha256": "cfb024226fd94f765fd35c12f297e10721cdc39cafae46512f5feef4f94a2f36",
-  "object_sha256": "797f67d15fcfd785c043c2ca97eaefd427e9c0b85a50c53dd0fc4f3e79f01c87",
+  "source_sha256": "43a1a56118994f41179703fbb1a236539b24292c26915cfea909123315de715a",
+  "object_sha256": "97f4696a40e6fae0b60d2963e4a70af78e76b79ad94912f1106718f19d516811",
   "default_LPS_import_exit_code": 0,
-  "default_LPS_sha256": "ff1afa456db6a6b52e844b4c045dfbfb8f2ed2465d2f3adfbb12add8209bba5a",
-  "public_consumer_command": "lean verification/lps1988/ConsumerAudit.lean",
-  "public_consumer_source_sha256": "83ed6f38bb22baab8077da1606c6f1dd3563c6b20370047c56041ad6bcfeebad",
-  "public_consumer_exit_code": 0
+  "default_LPS_sha256": "4897d5f520534e55fab50a101dffcad5274ba2996265f3a9f1ace425067cb5b4",
+  "public_consumer_command": "lake env lean verification/lps1988/ConsumerAudit.lean",
+  "public_consumer_source_sha256": "ac9d649c772a180c8bd1b77526d299331bae97b7576ae0a94388bcea85537ad4",
+  "public_consumer_exit_code": 0,
+  "default_module": "LPS1988",
+  "default_entry_sha256": "352a23849fb6454e3fce381340f8b42a77500329d1a5bb389e1eb49f41e673bd",
+  "default_entry_exit_code": 0
 }

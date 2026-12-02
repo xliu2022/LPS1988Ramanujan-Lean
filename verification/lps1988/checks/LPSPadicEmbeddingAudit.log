@@ -1,9 +1,0 @@
-'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.padicPGL_eq_one' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadicAt_classOf' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaPadic_injective' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

@@ -1,3 +1,3 @@
 module
-import IntervalsTuran.OriginalProof.Section2.GeneralGirthMatrixComparison
-#print axioms IntervalsTuran.OriginalProof.Section2.LPSMatrixComparison.simultaneous_projective_conjugacy
+import LPS1988.OriginalProof.Section2.GeneralGirthMatrixComparison
+#print axioms LPS1988.OriginalProof.Section2.LPSMatrixComparison.simultaneous_projective_conjugacy

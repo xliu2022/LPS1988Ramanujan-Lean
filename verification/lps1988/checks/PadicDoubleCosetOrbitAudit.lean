@@ -1,4 +1,4 @@
 module
-import IntervalsTuran.OriginalProof.Section2.PadicDoubleCosetOrbit
-#print axioms IntervalsTuran.LPS1988.PadicTree.doubleCosetEquivOrbit
-#print axioms IntervalsTuran.LPS1988.PadicTree.doubleCosetOrbitGraphIso
+import LPS1988.OriginalProof.Section2.PadicDoubleCosetOrbit
+#print axioms LPS1988.PadicTree.doubleCosetEquivOrbit
+#print axioms LPS1988.PadicTree.doubleCosetOrbitGraphIso

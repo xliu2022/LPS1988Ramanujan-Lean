@@ -1,4 +1,4 @@
 module
-import IntervalsTuran.OriginalProof.Section2.LPSPrescribedGirthPaper
-#print axioms IntervalsTuran.LPS1988.prescribed_independence_exponent
-#print axioms IntervalsTuran.LPS1988.regular_prescribed_independence_exponent
+import LPS1988.OriginalProof.Section2.LPSPrescribedGirthPaper
+#print axioms LPS1988.prescribed_independence_exponent
+#print axioms LPS1988.regular_prescribed_independence_exponent

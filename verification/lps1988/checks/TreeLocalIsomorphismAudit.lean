@@ -1,3 +1,3 @@
 module
-import IntervalsTuran.OriginalProof.Section2.TreeLocalIsomorphism
-#print axioms IntervalsTuran.LPS1988.graphIsoOfLocallyBijectiveToTree
+import LPS1988.OriginalProof.Section2.TreeLocalIsomorphism
+#print axioms LPS1988.graphIsoOfLocallyBijectiveToTree

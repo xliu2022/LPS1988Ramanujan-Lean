@@ -1,3 +1,3 @@
 module
-import IntervalsTuran.OriginalProof.Section2.QuaternionTreeOrbitQuotient
-#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionCongruence.lambdaOrbitQuotientIso
+import LPS1988.OriginalProof.Section2.QuaternionTreeOrbitQuotient
+#print axioms LPS1988.OriginalProof.Section2.QuaternionCongruence.lambdaOrbitQuotientIso

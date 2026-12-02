@@ -1,3 +1,3 @@
 module
-import IntervalsTuran.OriginalProof.Section2.QuaternionIntegerUnits
-#print axioms IntervalsTuran.OriginalProof.Section2.QuaternionFactorization.isUnit_iff_signed_axis
+import LPS1988.OriginalProof.Section2.QuaternionIntegerUnits
+#print axioms LPS1988.OriginalProof.Section2.QuaternionFactorization.isUnit_iff_signed_axis

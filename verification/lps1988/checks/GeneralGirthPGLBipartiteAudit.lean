@@ -1,3 +1,3 @@
 module
-import IntervalsTuran.OriginalProof.Section2.GeneralGirthPGLBipartite
-#print axioms IntervalsTuran.OriginalProof.Section2.GeneralPGL.simpleGraph_bipartite
+import LPS1988.OriginalProof.Section2.GeneralGirthPGLBipartite
+#print axioms LPS1988.OriginalProof.Section2.GeneralPGL.simpleGraph_bipartite
